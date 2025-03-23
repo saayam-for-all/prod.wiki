@@ -5,7 +5,10 @@ The meetings are scheduled at 1pm PST every Monday, Wednesday and Thursday.
 
 ***
 <details>
-<summary>**Meeting - 3/21/2025**</summary>
+<summary>Meeting - 3/21/2025</summary>
+
+### Date and Time:
+* Friday 21st March 2025 - 1pm PST
 
 ### Meeting Lead:
 * Rao Bhethanabotla
