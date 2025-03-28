@@ -28,5 +28,6 @@ The meetings are scheduled at 1pm PST every Monday and Friday.
 * The dashboard should be different according to the role of the user.
 * Will be doing Binary Match in the MVP
 * If a volunteer or above creates a help request, another drop down option should be there asking whether the user wants to become the lead volunteer or not.
+</details>
 
 ***
