@@ -5,6 +5,30 @@ The meetings are scheduled at 1pm PST every Monday and Friday.
 
 ***
 <details>
+<summary>Meeting - 3/28/2025</summary>
+
+### Date and Time:
+* Friday 28th March 2025 - 1pm PST
+
+### Meeting Lead:
+* Rao Bhethanabotla
+
+### Attendees:
+* Ishita
+* Shashikiran
+* Uzair
+* Pranav
+* Advita
+* Vanshika
+
+### Topics Discussed:
+* 
+
+</details>
+
+***
+
+<details>
 <summary>Meeting - 3/21/2025</summary>
 
 ### Date and Time:
