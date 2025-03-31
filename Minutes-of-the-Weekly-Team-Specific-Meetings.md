@@ -55,3 +55,38 @@ The meetings are scheduled at 1pm PST every Monday and Friday.
 </details>
 
 ***
+
+<details>
+<summary>Meeting - 3/31/2025</summary>
+
+### Date and Time: Monday 31th March 2025 - 1pm PST
+
+### Attendees:
+
+* Rao Bhethanabotla
+* Poorva
+* Ishita
+* Uzair
+* Vanshika
+* Monish 
+
+### Topics Discussed:
+
+* Discuss about the categories/ sub categories to be added in every phases.
+* Discussed about the task management in product management team.
+
+### Action Items:
+
+* Add as many points in services section for all categories. We will release/add more  categories in up coming phases.
+
+* Add Similar tasks page in product management GitHub that will list all volunteer working on their task
+
+* Add page owners for each task/ page.
+
+* Add volunteer for mobile app and web app tasks, so that they can compare both the application simultaneously.
+
+* Review all the proposed 0.5 MVP pages.
+
+</details>
+
+***
