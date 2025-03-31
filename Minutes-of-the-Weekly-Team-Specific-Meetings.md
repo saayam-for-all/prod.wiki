@@ -36,7 +36,6 @@ The meetings are scheduled at 1pm PST every Monday and Friday.
 
 </details>
 
-***
 
 
 ***
