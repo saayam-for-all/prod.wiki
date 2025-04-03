@@ -11,7 +11,7 @@ The meetings are scheduled at 1pm PST every Monday and Friday.
 ### Attendees:
 
 * Rao Bhethanabotla
-* Poorva
+* Purva
 * Ishita
 * Uzair
 * Vanshika
