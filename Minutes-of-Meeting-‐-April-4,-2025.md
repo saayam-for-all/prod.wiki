@@ -45,6 +45,23 @@ The meetings are scheduled at 1pm PST every Monday and Friday.
     * All members are asked to visit and log in to the Saayam webpage before the next meeting.
 
 ***
+***
+<details>
+<summary>Meeting - 3/31/2025</summary>
+
+### Date and Time:
+* Friday 31st March 2025 - 1pm PST
+
+### Meeting Lead:
+* Rao Bhethanabotla
+
+### Attendees:
+* Ishita
+* Shashikiran
+* Uzair
+* Pranav
+* Advita
+* Mohnish
 
 ### Topics Discussed:
 
