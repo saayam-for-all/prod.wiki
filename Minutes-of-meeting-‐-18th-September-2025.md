@@ -45,36 +45,20 @@ Sushma Preethi
 Virat Sharma,
 Vivek Kathrotiya
 
+### Topics Discussed:
+Discussed on roles and responsibilities of BA, PM, Finance and Marketing teams.
+Identify what are the 1.0 MVP pages.
+Explanation the working and requirements of the Web pages.
+
+
+### Progress: Currently, volunteers are working on the assigned Git tasks. Trying to work on the 6 major Categories and their use cases.
+
 ### Key Points & Action Items:
 
 - Remove the Google Sheets link from the WIKI page.
 - On the Release Roadmap Slide the bottom two boxes needs to be marked as Release 1.0 (bottom right) and Release 2.0 (bottom left).
 - All the use cases needs to be organised as per the cat_id based on the category and the sub categories.
 
-
-
-## Table of Contents  
-- Every Monday at 2 PM PST our Project Management meeting is scheduled.   
-
-</details>
-
----
-
-<details>
-
-<summary>Meeting - 08/25/2025</summary>
-
-### Date & Time:  
-- 2PM PST  
-
-### Meeting Lead:  
-- Manoj Mullapudi
-
-
----
-
-<details>
-<summary>Meeting - 03/17/2025</summary>
 
 ### Date & Time:  
 - 2PM PST  
