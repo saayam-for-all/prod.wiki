@@ -1,4 +1,4 @@
-# Welcome to the Product Management Wiki!  
+![alt](url)# Welcome to the Product Management Wiki!  
 
 **Purpose:**  
 This page is designed to document the minutes of our weekly Product Management team meetings. It will include details such as attendees, topics discussed, action items, and project-specific updates from each project manager. This page integrates project updates, providing a clear and concise record of progress, challenges, and next steps for each project. The page is publicly visible, so avoid including sensitive or personal information such as emails, phone numbers, or links.  
