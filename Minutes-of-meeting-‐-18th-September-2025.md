@@ -58,5 +58,241 @@ Explanation the working and requirements of the Web pages.
 - On the Release Roadmap Slide the bottom two boxes needs to be marked as Release 1.0 (bottom right) and Release 2.0 (bottom left).
 - All the use cases needs to be organised as per the cat_id based on the category and the sub categories.
 
+<details> <summary>Meeting - 05/27/2025</summary>
+Date & Time:
+
+Tuesday, May 27, 2025
+
+Meeting Lead:
+
+Rao
+
+Date: 27-May-2025
+
+Attendees:
+Product Managers, Business Analysts, UI/UX Team, Developers
+
+Topics Discussed:
+
+Website & Content Updates
+
+Technical Deployment & Hosting Strategy
+
+Use Case Finalization & Labeling
+
+UI/UX Workflow Mapping
+
+Stripe Integration & Contact Routing
+
+Collaborator Listings & Legal Consents
+
+Key Points & Action Items:
+
+Website & Profile Page Updates
+
+Add Ashwini as new director.
+
+Include Shiram’s photo.
+
+Finalize public-facing titles and roles (important for SEO).
+
+Pages to update: Our Mission, In the News, How We Operate, Our Collaborators.
+
+Collaborator & Business Listing
+
+Rishita to obtain written consent for listing collaborator logos.
+
+Marketing & business teams to reach out to MVP-related organizations.
+
+Add ticker on homepage with verified collaborator names.
+
+Contact Us Page
+
+Clarify routing: HR@, Info@, or Directors@.
+
+Implement routing logic.
+
+Test form submission behavior.
+
+Stripe & Donation Page
+
+Stripe activation post-launch.
+
+Current site (scamforall.org) must be live for Stripe validation.
+
+Host frontend on AWS S3; configure Route 53 forwarding.
+
+MVP 0.5 Deployment Plan
+
+Code flow: test → dev → main.
+
+Final bundle tested on helpforeveryone domain.
+
+Confirm AWS S3 setup & domain mapping with Nitty Gritti.
+
+Use Case & Category Finalization
+
+Finalize 6 main categories + General Health.
+
+BAs + PMs to define labels (main/sub).
+
+UX team to: fix cascading dropdowns, add in-person/remote toggle, align UI with structure.
+
+Elderly Support Use Case (Leads: Pranav & Lalit)
+
+Inputs: Location, housing type, accessibility needs.
+
+Use external inspirations (apartments.com, expedia.com).
+
+Work with Sparsha to link doc in central sheet.
+
+Documentation & Ownership
+
+Each use case must include: user story, inputs, UI flow suggestions.
+
+Sparsha to maintain doc, assign owners, and link references.
+
+Progress:
+
+MVP 0.5 will prioritize functionality over deadline.
+
+Contact form routing logic confirmed.
+
+Documentation must be assigned before UI handoff.
+
+Next Steps:
+
+Rishita → finalize consents.
+
+Rashmi → resolve form UI & markup issues.
+
+PMs & BAs → finalize category/subcategory labels.
+
+Stripe integration post-launch.
+
+Complete AWS S3 + Route 53 setup for 0.5 release.
+
+<details> <summary>Meeting - 04/04/2025</summary>
+Date & Time:
+
+Friday, April 4, 2025 – 1PM PST
+
+Meeting Lead:
+
+Rao Bhethanabotla
+
+Date: 04-Apr-2025
+
+Attendees:
+Mohnish Sancheti, Vivek Boppudi, Rao Bhethanabotla, Pranav Sasidharan, Shashikiran Devadiga, Ishita Rastogi, Advita Ingale
+
+Topics Discussed:
+
+Walkthrough of Saayam Login Page
+
+Use Case Document Review
+
+Timesheet Update – GitHub ID
+
+Slide Deck Preparation
+
+New Field for Help Request Form (Post-MVP)
+
+Saayam Webpage Review
+
+Key Points & Action Items:
+
+All members to review Use Cases Google Doc and suggest additions.
+
+Everyone must update GitHub ID in timesheet.
+
+Each member prepares a 2–3 slide progress summary.
+
+Action Item: Pranav to present slides in next meeting.
+
+New dropdown field: “Is this request for yourself?” (Yes/No) → validated by Purva (Post-MVP).
+
+All members to log in to Saayam webpage before next meeting.
+
+<details> <summary>Meeting - 03/31/2025</summary>
+Date & Time:
+
+Monday, March 31, 2025 – 1PM PST
+
+Meeting Lead:
+
+Rao Bhethanabotla
+
+Date: 31-Mar-2025
+
+Attendees:
+Rao Bhethanabotla, Purva, Ishita, Uzair, Vanshika, Monish
+
+Topics Discussed:
+
+Help request categories & subcategories for releases
+
+Task management in PM team
+
+Key Points & Action Items:
+
+Add service points in all categories (release in phases).
+
+Create Similar Tasks page in GitHub to track volunteers.
+
+Assign page owners for each task/page.
+
+Assign volunteers for mobile & web apps (for side-by-side comparison).
+
+Review all proposed 0.5 MVP pages.
+
+<details> <summary>Meeting - 03/28/2025</summary>
+Date & Time:
+
+Friday, March 28, 2025 – 1PM PST
+
+Meeting Lead:
+
+Rao Bhethanabotla
+
+Date: 28-Mar-2025
+
+Attendees:
+Ishita, Shashikiran, Uzair, Pranav, Advita, Vanshika
+
+Topics Discussed:
+
+(Not fully documented – no details provided in MoM)
+
+<details> <summary>Meeting - 03/21/2025</summary>
+Date & Time:
+
+Friday, March 21, 2025 – 1PM PST
+
+Meeting Lead:
+
+Rao Bhethanabotla
+
+Date: 21-Mar-2025
+
+Attendees:
+Ishita, Meghana, Vivek, Pranav
+
+Topics Discussed:
+
+Consistency between webapp & mobile app (same PM for both).
+
+“About Us” → new title covering all members (Directors, Advisors, Executives).
+
+Contact Page → add visual element for attractiveness.
+
+Need to create email alias.
+
+Dashboard customization per role.
+
+Binary Match feature in MVP.
+
+If volunteer creates help request → dropdown for “Lead Volunteer” option.
+
 </details>
 
