@@ -1,4 +1,4 @@
-![alt](url)# Welcome to the Product Management Wiki!  
+## Welcome to the Product Management Wiki!  
 
 **Purpose:**  
 This page is designed to document the minutes of our weekly Product Management team meetings. It will include details such as attendees, topics discussed, action items, and project-specific updates from each project manager. This page integrates project updates, providing a clear and concise record of progress, challenges, and next steps for each project. The page is publicly visible, so avoid including sensitive or personal information such as emails, phone numbers, or links.  
@@ -59,7 +59,7 @@ Explanation the working and requirements of the Web pages.
 - All the use cases needs to be organised as per the cat_id based on the category and the sub categories.
 
 </details>
-
+---
 <details>
 <summary>Meeting - 05/27/2025</summary>
 
@@ -136,8 +136,7 @@ Product Managers, Business Analysts, UI/UX Team, Developers
 - Complete AWS S3 + Route 53 setup for 0.5 release.  
 
 </details>
-
-
+---
 <details>
 <summary>Meeting - 04/04/2025</summary>
 
@@ -169,8 +168,7 @@ Mohnish Sancheti, Vivek Boppudi, Rao Bhethanabotla, Pranav Sasidharan, Shashikir
 - All members to log in to Saayam webpage before next meeting.  
 
 </details>
-
-
+---
 <details>
 <summary>Meeting - 03/31/2025</summary>
 
@@ -197,8 +195,7 @@ Rao Bhethanabotla, Purva, Ishita, Uzair, Vanshika, Monish
 - Review all proposed 0.5 MVP pages.  
 
 </details>
-
-
+---
 <details>
 <summary>Meeting - 03/28/2025</summary>
 
@@ -217,8 +214,7 @@ Ishita, Shashikiran, Uzair, Pranav, Advita, Vanshika
 - *(Not fully documented – no details provided in MoM)*  
 
 </details>
-
-
+---
 <details>
 <summary>Meeting - 03/21/2025</summary>
 
