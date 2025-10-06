@@ -14,42 +14,40 @@ This page is designed to document the minutes of our weekly Product Management t
 • Akshay Bhagwat / Niharthi Muddada (discussion leads)
 
 ### Attendees:
-• Abhay Suresh Patil
-• Akshay Bhagwat
-• Aneesh Potnis
-• Anirudh Dharmavaram
-• Atharva Dale
-• Bhanu Teja
-• Chandrikarani Vaidya
-• Koushi Kothari
-• Loka Adarsh
-• Mehal Gosalia
-• Mihir Patel
-• Mudita Pachisia
-• Pradnya Karwade
-• Pradumna Patki
-• Pratik Darade
-• Priyanka Tiwari
-• Rithvik M N
-• Ritik Parmar
-• Saahitya Yadav
-• Shreyash Shinkar
-• Shubham Das
-• Shyam Desai
-• Soumyata Binani
-• Surajit Patra (Host)
-• Surajit’s Notetaker (Otter.ai)
-• Sylvester Rodrigues
-• Virat Sharma
-• Vivek Kathrotiya
+Abhay Suresh Patil
+Akshay Bhagwat
+Aneesh Potnis
+Anirudh Dharmavaram
+Atharva Dale
+Bhanu Teja
+Chandrikarani Vaidya
+Koushi Kothari
+Loka Adarsh
+Mehal Gosalia
+Mihir Patel
+Mudita Pachisia
+Pradnya Karwade
+Pradumna Patki
+Pratik Darade
+Priyanka Tiwari
+Rithvik M N
+Ritik Parmar
+Saahitya Yadav
+Shreyash Shinkar
+Shubham Das
+Shyam Desai
+Soumyata Binani
+Surajit Patra (Host)
+Sylvester Rodrigues
+Virat Sharma
+Vivek Kathrotiya
 
 ### Topics Discussed:
 • Language Support for MVP 1.2: Support for 10 languages; assignment of 2 PMs per language.
 • Cross-functional Team Requirement: Teams to include BA, front-end engineer, UX, and QA.
 • Page Ownership Table: Recreate similar to dev-sec-ops dashboard (Priyanka & Virat responsible).
 • Sign-Up & Login Pages: Add asterisks for mandatory fields; Koushi & Hidanshi responsible.
-• Project Management Group: New members must join, get GitHub access, and coordinate tasks
-with Manoj.
+• Project Management Group: New members must join, get GitHub access, and coordinate tasks with Manoj.
 • Use Case Presentations: Must follow schedule and provide feedback to Rao.
 • Site Map & Web App: Abhay tasked with reviewing and updating site map.
 • Onboarding & Tracking: Importance of GitHub access form, tracking new members in PM group.
