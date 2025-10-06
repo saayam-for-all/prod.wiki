@@ -6,10 +6,13 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 <details>
 <summary>Meeting - 10/02/2025</summary>
+
 ### Date & Time:
 • 10/02/2025, 2PM PST
+
 ### Meeting Lead:
 • Akshay Bhagwat / Niharthi Muddada (discussion leads)
+
 ### Attendees:
 • Abhay Suresh Patil
 • Akshay Bhagwat
@@ -39,6 +42,7 @@ This page is designed to document the minutes of our weekly Product Management t
 • Sylvester Rodrigues
 • Virat Sharma
 • Vivek Kathrotiya
+
 ### Topics Discussed:
 • Language Support for MVP 1.2: Support for 10 languages; assignment of 2 PMs per language.
 • Cross-functional Team Requirement: Teams to include BA, front-end engineer, UX, and QA.
@@ -49,12 +53,14 @@ with Manoj.
 • Use Case Presentations: Must follow schedule and provide feedback to Rao.
 • Site Map & Web App: Abhay tasked with reviewing and updating site map.
 • Onboarding & Tracking: Importance of GitHub access form, tracking new members in PM group.
+
 ### Progress:
 • Assignments for 10 languages clarified and wiki link shared.
 • Page ownership recreation assigned to Priyanka Tiwari and Virat Sharma.
 • Sign-up/login mandatory field issue assigned to Koushi and Hidanshi.
 • Abhay and Ritik joined PM group, pending GitHub access.
 • Ongoing review of use cases by Rao; updates needed.
+
 ### Key Points & Action Items:
 • Recreate page ownership table (Priyanka, Virat).
 • Fix/update use cases reviewed by Rao.
@@ -65,6 +71,7 @@ with Manoj.
 • Ensure GitHub access for new members (Surajit to share form).
 • Track onboarding and assignments in PM group.
 • Attend daily scrums for alignment with Rao’s feedback.
+
 </details>
 
 
