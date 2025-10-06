@@ -4,18 +4,19 @@
 This page is designed to document the minutes of our weekly Product Management team meetings. It will include details such as attendees, topics discussed, action items, and project-specific updates from each project manager. This page integrates project updates, providing a clear and concise record of progress, challenges, and next steps for each project. The page is publicly visible, so avoid including sensitive or personal information such as emails, phone numbers, or links.  
 
 ---
+
 <details>
 <summary>Meeting - 10/02/2025</summary>
 
 ### Date & Time:  
-- Thursday, October 2, 2025 – 2PM PST  
+•  2PM PST  
 
 ### Meeting Lead:  
-- Akshay Bhagwat / Niharthi Muddada  
+•  Akshay Bhagwat / Niharthi Muddada  
 
 ### Date: 02-Oct-2025  
 
-**Attendees:**  
+### Attendees:  
 Abhay Suresh Patil,  
 Akshay Bhagwat,  
 Aneesh Potnis,  
@@ -39,41 +40,40 @@ Shreyash Shinkar,
 Shubham Das,  
 Shyam Desai,  
 Soumyata Binani,  
-Surajit Patra (Host),  
+Surajit Patra,  
 Sylvester Rodrigues,  
 Virat Sharma,  
 Vivek Kathrotiya  
 
-### Topics Discussed:
-- **Language Support for MVP 1.2:** Support for 10 languages; assign 2 PMs per language.  
-- **Cross-functional Teams:** Each to include BA, front-end engineer, UX, and QA.  
-- **Page Ownership Table:** To be recreated similar to dev-sec-ops dashboard (Priyanka & Virat responsible).  
-- **Sign-Up & Login Pages:** Add asterisks for mandatory fields (Koushi & Hidanshi responsible).  
-- **Project Management Group:** New members to join, gain GitHub access, and coordinate with Manoj.  
-- **Use Case Presentations:** Must follow schedule and share feedback with Rao.  
-- **Site Map & Web App:** Abhay to review and update site map.  
-- **Onboarding & Tracking:** Stress on GitHub access form and tracking new members in PM group.  
+### Topics Discussed:  
+•  Language Support for MVP 1.2 — support for 10 languages with two PMs assigned per language.  
+•  Need for cross-functional teams for each language (BA, front-end engineer, UX, QA).  
+•  Page ownership table to be recreated similar to the Dev-Sec-Ops dashboard (Priyanka & Virat responsible).  
+•  Sign-up & Login pages to include asterisks for mandatory fields (Koushi & Hidanshi responsible).  
+•  New members to join the Product Management group, request GitHub access, and coordinate with Manoj.  
+•  Importance of following the Use Case Presentation schedule and sharing updates with Rao.  
+•  Site Map review and update assigned to Abhay.  
+•  Onboarding and tracking new members in the PM group discussed.  
 
-### Progress:
-- Assignments for 10 languages clarified; wiki link shared.  
-- Page ownership table recreation assigned to Priyanka and Virat.  
-- Sign-up/login field updates assigned to Koushi and Hidanshi.  
-- Abhay and Ritik joined PM group (GitHub access pending).  
-- Rao reviewing use cases; updates needed.  
+### Progress:  
+•  Assignments for 10 languages clarified and Wiki link shared.  
+•  Page ownership recreation assigned to Priyanka Tiwari and Virat Sharma.  
+•  Sign-up/Login mandatory field updates in progress.  
+•  Abhay and Ritik joined PM group, pending GitHub access.  
+•  Ongoing review of use cases by Rao; updates needed from respective owners.  
 
-### Key Points & Action Items:
-- Recreate page ownership table (Priyanka, Virat).  
-- Fix/update use cases reviewed by Rao.  
-- New members to post in PM group if unassigned.  
-- Add asterisks for mandatory fields on sign-up/login pages.  
-- Coordinate translation and content editing for 10 languages.  
-- Update site map (Abhay).  
-- Ensure GitHub access for new members (Surajit to share form).  
-- Track onboarding and assignments within PM group.  
-- Attend daily scrums for alignment with Rao’s feedback.  
+### Key Points & Action Items:  
+•  Recreate page ownership table (Priyanka, Virat).  
+•  Fix and update use cases reviewed by Rao.  
+•  New members to post in PM group if unassigned.  
+•  Add asterisks for mandatory fields (Sign-up/Login pages).  
+•  Coordinate translation and editing of content into 10 target languages.  
+•  Update and maintain Site Map responsibilities (Abhay).  
+•  Ensure GitHub access for all new members (Surajit to share form).  
+•  Track onboarding and assignments in PM group.  
+•  Attend daily scrum meetings to stay aligned with Rao’s feedback.  
 
 </details>
-
 
 
 <details>
