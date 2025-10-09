@@ -6,6 +6,78 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 
 <details>
+<summary>Meeting - 10/09/2025</summary>
+
+### Date & Time:  
+•  2PM PST  
+
+### Meeting Lead:  
+•  Rao Bhethanabotla  
+
+### Date: 09-Oct-2025  
+
+### Attendees:  
+Abhay Suresh Patil,  
+Akshay Bhagwat,  
+Aneesh Potnis,  
+Anirudh Dharmavaram,  
+Atharva Dale,  
+Bhanu Teja,  
+Chandrikarani Vaidya,  
+Koushi Kothari,  
+Loka Adarsh,  
+Mehal Gosalia,  
+Mihir Patel,  
+Mudita Pachisia,  
+Pradnya Karwade,  
+Pradumna Patki,  
+Pratik Darade,  
+Priyanka Tiwari,  
+Rithvik M N,  
+Ritik Parmar,  
+Saahitya Yadav,  
+Shreyash Shinkar,  
+Shubham Das,  
+Shyam Desai,  
+Soumyata Binani,  
+Surajit Patra,  
+Sylvester Rodrigues,  
+Virat Sharma,  
+Vivek Kathrotiya  
+
+### Topics Discussed:  
+•  Categorization of help content for the web app release using 6 predefined categories.  
+•  Completion of use cases for help request categories and backend integration.  
+•  Creation of a wiki page listing all application pages, their owners, and roles (Product, BA, QA, UI/UX).  
+•  Dashboard improvements: transition from pagination to infinite scrolling, filtering and column optimization, and mobile experience enhancements.  
+•  Understanding user terminology (e.g., sign up vs sign in) and additional fields for specific categories (e.g., rental “property type” and “agreement type”).  
+•  Role of product managers in representing end-user needs, providing feedback, and implementing features.  
+•  Matching volunteers with help requests using fuzzy logic and clustering algorithms in the steward role.  
+
+### Progress:  
+•  Use cases for help request categories in progress; numbering system discussed and to be followed.  
+•  Wiki page structure for page ownership table proposed.  
+•  Coordination with backend teams for integrating categorization and numbering system ongoing.  
+•  UX/UI changes for dashboard filtering and infinite scrolling under discussion.  
+•  Standard property types for rental requests agreed upon; additional fields identified.  
+•  Awareness raised for product managers to capture user terminology and feedback accurately.  
+
+### Key Points & Action Items:  
+•  Complete use cases for help request categories following numbering system.  
+•  Create a wiki page listing all application pages, owners, and associated roles.  
+•  Coordinate with request microservice and database engineering teams for backend integration of categorization system.  
+•  Extend categorization and numbering approach to use cases for next release.  
+•  Work with UX/UI team to implement dashboard changes: infinite scrolling, filter/column optimization.  
+•  Ensure dashboard shows only relevant data based on user preferences.  
+•  Filter data by status, location, and category for better mobile experience.  
+•  Represent end-user needs and provide feedback to improve product design and functionality.  
+•  Identify and implement additional fields for specific categories, e.g., rental property type, agreement type, budget.  
+
+</details>
+
+
+
+<details>
 <summary>Meeting - 10/02/2025</summary>
 
 ### Date & Time:  
