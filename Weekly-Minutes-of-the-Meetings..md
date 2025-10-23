@@ -25,8 +25,7 @@ Rishita Rao Puri,
 Pradnya Karwade, 
 
 ### Topics Discussed:  
-•  Importance of product managers understanding the **product roadmap** and demonstrating confidence in presentations.  
-•  Discussion on using **Otter.ai** for meeting transcription and its integration with Zoom.  
+•  Importance of product managers understanding the **product roadmap** and demonstrating confidence in presentations.   
 •  Need for product managers to **document all features** thoroughly and update the **product wiki** and roadmap.  
 •  Review of **user experience flow** — homepage, login functionality, and collaborator logos.  
 •  Emphasis on understanding the **application architecture, infrastructure**, and **GDPR compliance** for data protection.  
