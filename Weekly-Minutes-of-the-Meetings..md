@@ -22,8 +22,7 @@ Akshay Bhagwat,
 Likhith Kumar Vuchooru,  
 Priyanka Tiwari,  
 Rishita Rao Puri,  
-Pradnya Karwade,  
-Surajit Patra (absent)  
+Pradnya Karwade, 
 
 ### Topics Discussed:  
 •  Importance of product managers understanding the **product roadmap** and demonstrating confidence in presentations.  
