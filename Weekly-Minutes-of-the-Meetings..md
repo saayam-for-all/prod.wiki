@@ -6,7 +6,7 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 
 <details>
-<summary>Meeting - 09/27/2025</summary>
+<summary>Meeting - 10/16/2025</summary>
 
 ### Date & Time:  
 •  2PM PST  
