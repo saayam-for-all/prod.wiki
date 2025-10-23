@@ -6,6 +6,55 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 
 <details>
+<summary>Meeting - 09/27/2025</summary>
+
+### Date & Time:  
+•  2PM PST  
+
+### Meeting Lead:  
+•  Rao Bhethanabotla  
+
+### Date: 27-Sep-2025  
+
+### Attendees:  
+Rao Bhethanabotla,  
+Akshay Bhagwat,  
+Likhith Kumar Vuchooru,  
+Priyanka Tiwari,  
+Rishita Rao Puri,  
+Pradnya Karwade,  
+Surajit Patra (absent)  
+
+### Topics Discussed:  
+•  Importance of product managers understanding the **product roadmap** and demonstrating confidence in presentations.  
+•  Discussion on using **Otter.ai** for meeting transcription and its integration with Zoom.  
+•  Need for product managers to **document all features** thoroughly and update the **product wiki** and roadmap.  
+•  Review of **user experience flow** — homepage, login functionality, and collaborator logos.  
+•  Emphasis on understanding the **application architecture, infrastructure**, and **GDPR compliance** for data protection.  
+•  Discussion on **new volunteer onboarding**, roadmap updates, and collaboration across PM, UX/UI, QA, and front-end teams.  
+•  Importance of showing faces during meetings and maintaining active participation.  
+
+### Progress:  
+•  Akshay Bhagwat and Likhith assigned to update the **product wiki page** and **1.2 MVP roadmap**.  
+•  Discussion held on improving confidence and ownership among PMs.  
+•  Rao demonstrated the **development and production environments** and explained user registration flow.  
+•  New **Razorpay payment option** to be added to 1.2 MVP roadmap.  
+•  Team briefed on GDPR, Cognito authentication, and infrastructure responsibilities.  
+
+### Key Points & Action Items:  
+•  Product managers to join **front-end**, **UX/UI**, and **QA** groups.  
+•  Likhith to add “**Payment option with Razorpay**” to the 1.2 MVP roadmap.  
+•  Akshay and Likhith to **update the product wiki** and ensure roadmap accuracy.  
+•  Priyanka to **separate the UX and UI groups** for better collaboration.  
+•  Rishita Rao Puri to prepare an **official collaborator sign-up form**.  
+•  Ensure all PMs review and understand the **product roadmap** before next meeting.  
+•  Maintain **GDPR compliance** — delete PII data upon request and document handling policies.  
+•  Continue attending **weekly product demo sessions** for hands-on familiarity with the app.  
+
+</details>
+
+
+<details>
 <summary>Meeting - 10/09/2025</summary>
 
 ### Date & Time:  
