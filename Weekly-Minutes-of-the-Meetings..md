@@ -23,6 +23,7 @@ Likhith Kumar Vuchooru,
 Priyanka Tiwari,  
 Rishita Rao Puri,  
 Pradnya Karwade, 
+Lenis Rodrigues
 
 ### Topics Discussed:  
 •  Importance of product managers understanding the **product roadmap** and demonstrating confidence in presentations.   
