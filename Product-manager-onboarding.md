@@ -25,11 +25,11 @@ https://docs.google.com/spreadsheets/d/1953HYGr4BwmYdH_10-Ig9blrKewNtzYvni-sgpUH
 
 Please use the sheets below to ensure your use cases follow the final MVP 1.0 structure, including formatting, additional field IDs, and category flows.
 
-Google sheet for a list of help request categories for 1.0 MVP:
+Google sheet for a list of help request categories for 1.0 MVP:(Read/View only)
 
 https://docs.google.com/document/d/1h9kFuHvxdGt_aRBzC0HN5P4HVg7gaiR5Fvh9LZwOFZM/edit?usp=sharing
 
-Excel sheet for use cases for 1.0 MVP:
+Excel sheet for use cases for 1.0 MVP:(Read/View only)
 
 https://docs.google.com/spreadsheets/d/1SJ-AmurfqEiDOxSX2lS_VdMNlsgesbd9SjAFRucAe4Q/edit?usp=sharing
 
