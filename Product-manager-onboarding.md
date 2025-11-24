@@ -13,22 +13,28 @@ You can choose a category that interests you from the documentation and begin id
 * **If team members are mentioned in the document:** Please reach out to them and work together.
 * **If no one is mentioned:** Send a message in the group expressing your interest in collaborating on that category.
 
-Once you find a team, work together to develop your use cases and record them in this spreadsheet. Refer to different pages to get an idea of writing use cases: [https://docs.google.com/spreadsheets/d/1953HYGr4BwmYdH_10-Ig9blrKewNtzYvni-sgpUHzWo/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1953HYGr4BwmYdH_10-Ig9blrKewNtzYvni-sgpUHzWo/edit?usp=sharing).
+Once you join a team, you will work together to create or update use cases and record them in the editable use case spreadsheet linked below.
+
+**Editable Use Case Spreadsheet (Add / Edit Use Cases)**:
+
+https://docs.google.com/spreadsheets/d/1953HYGr4BwmYdH_10-Ig9blrKewNtzYvni-sgpUHzWo/edit?usp=sharing
+
+(Use this sheet to write, update, and maintain your use cases.)
 
 **Reference Sheets for Use Cases**
 
-Please use the following reference sheets while creating and updating use cases:
+Please use the sheets below to ensure your use cases follow the final MVP 1.0 structure, including formatting, additional field IDs, and category flows.
 
-* **1.0 MVP Help Categories – Master Reference** (Read-Only)
+Google sheet for a list of help request categories for 1.0 MVP:
 
-Below are the completed Help Request Categories for the 1.0 MVP as defined in the master reference sheet.
+https://docs.google.com/document/d/1h9kFuHvxdGt_aRBzC0HN5P4HVg7gaiR5Fvh9LZwOFZM/edit?usp=sharing
 
-**Reference Sheet**: https://docs.google.com/spreadsheets/d/1SJ-AmurfqEiDOxSX2lS_VdMNlsgesbd9SjAFRucAe4Q/preview
+Excel sheet for use cases for 1.0 MVP:
 
-This sheet contains all finalized category structures, additional fields, and use-case formatting for MVP 1.0.
+https://docs.google.com/spreadsheets/d/1SJ-AmurfqEiDOxSX2lS_VdMNlsgesbd9SjAFRucAe4Q/edit?usp=sharing
 
- **View-Only Google Sheet**:
-https://docs.google.com/spreadsheets/d/1SJ-AmurfqEiDOxSX2lS_VdMNlsgesbd9SjAFRucAe4Q/preview
+
+
 ## Meetings and Updates
 
 When you finish a task, let the group know and tell us if you're ready to present.
