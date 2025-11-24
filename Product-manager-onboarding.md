@@ -15,6 +15,16 @@ You can choose a category that interests you from the documentation and begin id
 
 Once you find a team, work together to develop your use cases and record them in this spreadsheet. Refer to different pages to get an idea of writing use cases: [https://docs.google.com/spreadsheets/d/1953HYGr4BwmYdH_10-Ig9blrKewNtzYvni-sgpUHzWo/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1953HYGr4BwmYdH_10-Ig9blrKewNtzYvni-sgpUHzWo/edit?usp=sharing).
 
+Reference Sheets for Use Cases
+
+Please use the following reference sheets while creating and updating use cases:
+
+* **1.0 MVP Help Categories – Master Reference** (Read-Only)
+
+This sheet contains all finalized category structures, additional fields, and use-case formatting for MVP 1.0.
+
+ **View-Only Google Sheet**:
+https://docs.google.com/spreadsheets/d/1SJ-AmurfqEiDOxSX2lS_VdMNlsgesbd9SjAFRucAe4Q/preview
 ## Meetings and Updates
 
 When you finish a task, let the group know and tell us if you're ready to present.
