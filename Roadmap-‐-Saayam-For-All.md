@@ -5,7 +5,7 @@ Each milestone focuses on expanding features, improving user experience, and pre
 
 ---
 
-<img width="1920" height="1080" alt="SaayamForAll" src="https://github.com/user-attachments/assets/9713cee9-5203-4c43-95a7-e74f3591b0f6" />
+<img width="1000" height="619" alt="SaayamForAll" src="https://github.com/user-attachments/assets/9713cee9-5203-4c43-95a7-e74f3591b0f6" />
 
 ---
 ## 🟩 0.5 MVP
