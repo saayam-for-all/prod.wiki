@@ -1,74 +1,92 @@
-# 🚀 Release Roadmap
+# Release Roadmap
 
 This roadmap outlines how the Saayam For All platform will evolve through multiple planned releases.  
 Each milestone focuses on expanding features, improving user experience, and preparing the platform for global adoption.
 
 ---
 
-<img width="1000" height="619" alt="SaayamForAll" src="https://github.com/user-attachments/assets/9713cee9-5203-4c43-95a7-e74f3591b0f6" />
+![SaayamForAll](https://github.com/user-attachments/assets/15fc8244-1580-43dc-8beb-ccd0998fac24)
 
 ---
-## 🟩 0.5 MVP
+
+## 0.5 MVP — May 31st, 2025
 
 The initial release establishes the core presence of the platform.  
 It focuses on launching basic informational pages and creating visibility for the organization.
 
-### **Key Highlights**
-- Sets up the public-facing website structure  
-- Introduces the organization, mission, and services  
-- Provides donation capability to start early engagement  
-- No authentication or user accounts yet  
+### Key Highlights
+- Web app static pages hosted on AWS S3:
+  - Home Page  
+  - About Us pages  
+  - Volunteer Services pages  
+  - Contact Us page  
+  - Donate page  
+- No login support  
+- Support only within the USA (initial rollout)
 
 ---
 
-## 🟨 0.8 MVP
+## 0.8 MVP — August 31st, 2025
 
-This milestone builds on the initial release by enhancing donor engagement and introducing early sustainability features.
+This milestone enhances donor engagement and introduces sustainability-related features.
 
-### **Key Highlights**
-- Adds basic advertisement or promotional space  
-- Expands donation options to support more payment methods  
-- Prepares the system for interactive user features coming later  
+### Key Highlights
+- Web app advertisement support  
+- More payment options available from the Donate page  
 
 ---
 
-## 🟧 1.0 MVP
+## 0.9 MVP — January 26th, 2026
+
+This update focuses on UI improvements, better navigation, and additional informational content.
+
+### Key Highlights
+- Add new advertisement templates to display as many ads as possible  
+- Add “In The News” page under the “About Us” menu  
+- Remove labels beside all toolbar icons (icons only)  
+  - Show text label on hover with i18n (language) support  
+- Update toolbar UI so all icons/buttons use a common CSS snippet for consistent look & feel  
+
+---
+
+## 1.0 MVP — July 4th, 2026
 
 The first fully functional operational release.  
-Users can now create accounts, request help, and volunteer.
+Users can now authenticate, request help, volunteer, and manage profiles.
 
-### **Key Highlights**
-- Launches secure login and authentication  
-- Enables creation and submission of help requests  
-- Allows volunteers to participate and support requests  
-- Provides dashboards tailored to each user role  
-- Establishes the core workflow engine for the platform  
-
----
-
-## 🔵 Release 1.0
-
-This release focuses on scalability, mobility, and smarter automation.
-
-### **Key Highlights**
-- Introduces a mobile app alongside the web platform  
-- Expands support beyond the USA to additional regions  
-- Adds advanced login and security mechanisms (2FA, fraud checks)  
-- Integrates AI-powered features, including volunteer–request matching  
-- Adds push notifications, feedback systems, and additional help categories  
+### Key Highlights
+- Web app login support with AWS Cognito  
+- Support for basic help request categories  
+- Support volunteer promotion  
+- Support profile page  
+- Role-based dashboards  
 
 ---
 
-## 🔵 Release 2.0
+## Release 1.0 — December 25th, 2026
 
-This major release enhances communication, collaboration, and community experience.
+A major expansion focusing on mobility, scale, and automation.
 
-### **Key Highlights**
-- Supports login via multiple identity providers (Google, Facebook, etc.)  
-- Introduces integrated communication channels (voice, video, text)  
-- Adds category-based discussion spaces for open conversations  
-- Expands service categories even further  
-- Focuses on long-term platform stability and community building  
+### Key Highlights
+- Mobile app and web app availability  
+- Expand support to India, EU, and China  
+- Enhanced security: social login, 2FA, fraud checks  
+- AI/ML + GPT-based volunteer–request matching  
+- Feedback system and push notifications  
+- Support more help request categories  
+- Marketplace option  
 
 ---
 
+## Release 2.0 — July 14th, 2027
+
+This release focuses on communication, community, and advanced collaboration.
+
+### Key Highlights
+- Enhanced login with external Identity Providers (Google, Facebook, etc.)  
+- Support for more help categories  
+- Integrated email, text, voice, and video communication  
+- More payment options in the Donate page  
+- NextDoor/Reddit-style public forums for open category discussions  
+
+---
