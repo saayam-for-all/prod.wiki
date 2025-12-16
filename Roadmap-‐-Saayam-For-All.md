@@ -5,7 +5,7 @@ Each milestone focuses on expanding features, improving user experience, and pre
 
 ---
 
-![SaayamForAll](https://github.com/user-attachments/assets/15fc8244-1580-43dc-8beb-ccd0998fac24)
+![SaayamForAll](https://github.com/user-attachments/assets/6c1b482d-d058-49f1-92ee-2f6596ee8af9)
 
 ---
 
