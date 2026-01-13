@@ -1,3 +1,7 @@
+# Organization Chart
+
+![Hierarchy](https://github.com/user-attachments/assets/64d63367-2ccb-432f-be6a-36bd0417f5bf)
+
 ## Team Leads / Managers
 
 ### Product Management
