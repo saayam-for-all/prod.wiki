@@ -2,7 +2,8 @@
 
 ![ORG-CHART](https://github.com/user-attachments/assets/f3bc2b09-900c-4bc5-a25f-eabc76c09e8e)
 
-## Team Leads / Managers
+---
+## Team Leads / Managers for all Groups
 
 ### Product Management
 - Priyanka Tiwari  
