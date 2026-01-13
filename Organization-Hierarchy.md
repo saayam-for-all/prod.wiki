@@ -61,12 +61,25 @@
 - Aakash Gangji  
 
 ### Request Microservice  
+- Sankeerth Bakki/
+- Naga Venkata Kanakalakshmi Murikipudi
+- Uma Rani Molleti
 
 ### Volunteer Microservice  
+- Ramya Magani 
+- Keerthi Reddy
+- Abhinav Kapa
+- Suraj Alluri
 
 ### Communications  
+- Shashwenth Muralidharan
 
 ### Spatial  
+- Vidhi Upadhyay 
+- Gourav Deshmukh
+- Harsha Vasinenku
+- Ashwini bailangadi
+- Sumeet Khedkar 
 
 ---
 
