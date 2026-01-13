@@ -1,2 +1,3 @@
 # This page defines the Hierarchy of Saayam For All organization
-![ORG](https://github.com/user-attachments/assets/27b954fe-7444-442d-9615-5072269ad9fd)
+
+![Hierarchy](https://github.com/user-attachments/assets/a0f660e1-2737-417d-a9a6-f83f16154885)
