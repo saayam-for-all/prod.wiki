@@ -59,13 +59,13 @@
 - Sugandha Agrawal  
 - Aakash Gangji  
 
-### Microservices
-- Request Microservice  
-- Volunteer Microservice  
+### Request Microservice  
 
-### Other Services
-- Communications  
-- Spatial  
+### Volunteer Microservice  
+
+### Communications  
+
+### Spatial  
 
 ---
 
