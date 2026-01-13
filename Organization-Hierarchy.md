@@ -61,7 +61,7 @@
 - Aakash Gangji  
 
 ### Request Microservice  
-- Sankeerth Bakki/
+- Sankeerth Bakki
 - Naga Venkata Kanakalakshmi Murikipudi
 - Uma Rani Molleti
 
