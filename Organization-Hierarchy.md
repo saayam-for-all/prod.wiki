@@ -3,7 +3,7 @@
 ![Hierarchy](https://github.com/user-attachments/assets/a0f660e1-2737-417d-a9a6-f83f16154885)
 
 ## Team Leads / Managers
-
+---
 ### Product Management
 - Priyanka Tiwari  
 - Akshay Bhagwat  
@@ -21,7 +21,6 @@
 - Sri Tejaswi Vadapalli  
 - Sharanya Domakonda  
 
----
 
 ## Front-End Team
 
@@ -42,7 +41,6 @@
 - Pranitha Palle  
 - Niharthi Muddada  
 
----
 
 ## Back-End Team
 
