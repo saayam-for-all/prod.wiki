@@ -1,6 +1,6 @@
 # Organization Chart
 
-![Hierarchy](https://github.com/user-attachments/assets/64d63367-2ccb-432f-be6a-36bd0417f5bf)
+![ORG-CHART](https://github.com/user-attachments/assets/f3bc2b09-900c-4bc5-a25f-eabc76c09e8e)
 
 ## Team Leads / Managers
 
