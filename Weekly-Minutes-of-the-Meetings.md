@@ -8,7 +8,7 @@ Meeting Lead:
 
 Date: 27-Sep-2025
 Attendees:
-Bhavya sree Nambeti (Me)
+Bhavya sree Nambeti
 Anirudh Kakumani
 Likhith Kumar Vuchooru
 Akshay Bhagwat
