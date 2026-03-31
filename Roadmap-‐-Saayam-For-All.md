@@ -5,11 +5,11 @@ Each milestone focuses on expanding features, improving user experience, and pre
 
 ---
 
-<img width="1920" height="1080" alt="SaayamForAll (1)" src="https://github.com/user-attachments/assets/92b30b69-ba5c-42e7-86ba-a4a1bc1f05a4" />
+<img width="1800" height="940" alt="SaayamForAll (1)" src="https://github.com/user-attachments/assets/92b30b69-ba5c-42e7-86ba-a4a1bc1f05a4" />
 
 ---
 
-## 0.5 MVP — May 31st, 2025
+## 0.5 MVP — May 31, 2025
 
 The initial release establishes the core presence of the platform.  
 It focuses on launching basic informational pages and creating visibility for the organization.
@@ -26,7 +26,7 @@ It focuses on launching basic informational pages and creating visibility for th
 
 ---
 
-## 0.8 MVP — August 31st, 2025
+## 0.8 MVP — August 31, 2025
 
 This milestone enhances donor engagement and introduces sustainability-related features.
 
@@ -36,7 +36,7 @@ This milestone enhances donor engagement and introduces sustainability-related f
 
 ---
 
-## 0.9 MVP — January 26th, 2026
+## 0.9 MVP — March 31, 2026
 
 This update focuses on UI improvements, better navigation, and additional informational content.
 
@@ -49,7 +49,7 @@ This update focuses on UI improvements, better navigation, and additional inform
 
 ---
 
-## 1.0 MVP — July 4th, 2026
+## 1.0 MVP — July 4, 2026
 
 The first fully functional operational release.  
 Users can now authenticate, request help, volunteer, and manage profiles.
@@ -63,7 +63,7 @@ Users can now authenticate, request help, volunteer, and manage profiles.
 
 ---
 
-## Release 1.0 — December 25th, 2026
+## Release 1.0 — December 25, 2026
 
 A major expansion focusing on mobility, scale, and automation.
 
@@ -78,7 +78,7 @@ A major expansion focusing on mobility, scale, and automation.
 
 ---
 
-## Release 2.0 — July 14th, 2027
+## Release 2.0 — July 14, 2027
 
 This release focuses on communication, community, and advanced collaboration.
 
