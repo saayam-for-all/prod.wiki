@@ -49,7 +49,7 @@ This update focuses on UI improvements, better navigation, and additional inform
 
 ---
 
-## 1.0 MVP — July 4, 2026
+## 1.0 MVP — December 25, 2026
 
 The first fully functional operational release.  
 Users can now authenticate, request help, volunteer, and manage profiles.
