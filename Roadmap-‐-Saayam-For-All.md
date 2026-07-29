@@ -4,8 +4,8 @@ This roadmap outlines how the Saayam For All platform will evolve through multip
 Each milestone focuses on expanding features, improving user experience, and preparing the platform for global adoption.
 
 ---
+<img width="620" height="344" alt="image" src="https://github.com/user-attachments/assets/7098c459-375b-4fe9-a1c9-615df472c272" />
 
-<img width="900" height="550" alt="SaayamForAll (1)" src="https://github.com/user-attachments/assets/92b30b69-ba5c-42e7-86ba-a4a1bc1f05a4" />
 
 ---
 
@@ -49,7 +49,7 @@ This update focuses on UI improvements, better navigation, and additional inform
 
 ---
 
-## 1.0 MVP — July 4, 2026
+## 1.0 MVP — December 25, 2026
 
 The first fully functional operational release.  
 Users can now authenticate, request help, volunteer, and manage profiles.
@@ -63,7 +63,7 @@ Users can now authenticate, request help, volunteer, and manage profiles.
 
 ---
 
-## Release 1.0 — December 25, 2026
+## Release 1.0 — August 15, 2027
 
 A major expansion focusing on mobility, scale, and automation.
 
@@ -78,7 +78,7 @@ A major expansion focusing on mobility, scale, and automation.
 
 ---
 
-## Release 2.0 — July 14, 2027
+## Release 2.0 — December 25, 2027
 
 This release focuses on communication, community, and advanced collaboration.
 
