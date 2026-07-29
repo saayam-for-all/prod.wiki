@@ -4,7 +4,7 @@ This roadmap outlines how the Saayam For All platform will evolve through multip
 Each milestone focuses on expanding features, improving user experience, and preparing the platform for global adoption.
 
 ---
-<img width="620" height="344" alt="image" src="https://github.com/user-attachments/assets/7098c459-375b-4fe9-a1c9-615df472c272" />
+<img width="900" height="550" alt="image" src="https://github.com/user-attachments/assets/7098c459-375b-4fe9-a1c9-615df472c272" />
 
 
 ---
