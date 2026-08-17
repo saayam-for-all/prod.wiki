@@ -12,16 +12,16 @@ This page is designed to document the minutes of our weekly Product Management t
 •  13-Aug-2026, 2PM PST  
 
 ### 1. Meeting Attendees:  
-Durga Venkata Sai Sri Kasagana (Project Manager),
-Vishwanath Patil (Project Manager),
-Praveen Ancha (Tech Lead),
-Amrutha Hari (Tech Lead),
-Aditya Valluri,
-Kartik,
-Mona Sree Muppala,
-Sachin Bajpai,
-Sambhavi,
-Sanjana Soudamini Cheripelly,
+Durga Venkata Sai Sri Kasagana (Project Manager),  
+Vishwanath Patil (Project Manager),  
+Praveen Ancha (Tech Lead),  
+Amrutha Hari (Tech Lead),  
+Aditya Valluri,  
+Kartik,  
+Mona Sree Muppala,  
+Sachin Bajpai,  
+Sambhavi,  
+Sanjana Soudamini Cheripelly,  
 Steven
 
 ### 2. Topics Discussed:  
