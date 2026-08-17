@@ -6,6 +6,48 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 
 <details>
+<summary>Meeting - 08/13/2026</summary>
+
+### Date & Time:  
+•  13-Aug-2026, 2PM PST  
+
+### 1. Meeting Attendees:  
+Durga Venkata Sai Sri Kasagana (Project Manager),
+Vishwanath Patil (Project Manager),
+Praveen Ancha (Tech Lead),
+Amrutha Hari (Tech Lead),
+Aditya Valluri,
+Kartik,
+Mona Sree Muppala,
+Sachin Bajpai,
+Sambhavi,
+Sanjana Soudamini Cheripelly,
+Steven
+
+### 2. Topics Discussed:  
+•  Meeting Ownership: Weekly team call facilitation handed over to the Project Managers. Tech Leads continue to set the agenda and define and assign tasks.
+•  BRD Status: Walked through BRD completion across assigned issues. Most BRDs confirmed complete, one flow diagram outstanding.
+•  Task Assignment: No new tasks assigned this cycle. Assignment targeted for end of week or Monday.
+•  Release Roadmap: Team to be split into two workstreams - Go-To-Market strategy and requirements drafting.
+•  Scrumban Transition: Moving off Google Sheets to the GitHub Scrumban board, with a 2–3 week transition window.
+•  Tracker Usage: With no tasks assigned, members to fill the BRD tracker this cycle instead of the Scrumban tracker.
+•  Capacity: Team requires additional volunteers to cover remaining tasks.
+•  Team Development: Members invited to propose work areas aligned with their own skill-building goals.
+
+### 3. To Do:  
+•  Tech Leads to assign new tasks to the team by end of week or Monday.
+•  Sachin to complete the outstanding flow diagram and update the BRD by end of weekend.
+•  Tech Leads to re-verify all submitted BRDs.
+•  Praveen to provide Kartik with an assigned issue and confirm his scope.
+•  Vishwanath to circulate the Go-To-Market group list for confirmation.
+•  All members complete the BRD tracker this cycle.
+•  PMs and Tech Leads to begin the transition from Google Sheets to the GitHub Scrumban board.
+•  Durga to raise the additional volunteer requirement with the PM Lead.
+
+</details>
+
+
+<details>
 <summary>Meeting - 10/16/2025</summary>
 
 ### Date & Time:  
