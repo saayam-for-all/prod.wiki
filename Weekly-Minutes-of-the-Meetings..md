@@ -6,6 +6,45 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 
 <details>
+<summary>Meeting - 08/20/2026</summary>
+
+### Date & Time:  
+•  20-Aug-2026, 2PM PST 
+
+### 1. Meeting Attendees:  
+Durga Venkata Sai Sri Kasagana (Project Manager), 
+Vishwanath Patil (Project Manager), 
+Praveen Ancha (Tech Lead), 
+Aditya Valluri, 
+Anjali Choudhary, 
+Mona Sree, 
+Niraj Patil, 
+Raksha Mohan, 
+Rithik Shetty,
+Sachin Bajpai, 
+Sanjana S Cheripelly, 
+Shambhavi Satish Patil, 
+Simran Thakuri, 
+Steven Saji Paul 
+
+### 2. Topics Discussed:  
+• Open Issue Review: Full review of all open GitHub Scrumban issues underway to confirm validity, ownership and dependencies. 
+• QA Testing: Team working through QA testing issues; issues retested and closed where no defects and no outstanding dependencies were found. 
+• Cross-Team Coordination: WebApp team contact established for Product Management. 
+• Communication Channel: Realigning team communication from WhatsApp to Slack. 
+• Roster Cleanup: Inactive volunteers reviewed and removed from the team roster and tracker. 
+
+### 3. To Do:  
+• All members to move communication to Slack and confirm workspace access. 
+• PMs to complete the roster cleanup and update the tracker. 
+• Team to complete the review of all open GitHub Scrumban issues. 
+• Team to continue retesting open issues and close those with no defects or dependencies. 
+• PMs to record attendance and send follow-ups after each weekly meeting. 
+
+</details>
+
+
+<details>
 <summary>Meeting - 08/13/2026</summary>
 
 ### Date & Time:  
