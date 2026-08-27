@@ -6,6 +6,58 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 
 <details>
+<summary>Meeting - 08/27/2026</summary>
+
+### Date & Time:  
+•  27-Aug-2026, 2PM PST 
+
+### 1. Meeting Attendees:  
+Durga Venkata Sai Sri Kasagana (Project Manager),  
+Vishwanath Patil (Project Manager),  
+Krishna Katta (Executive),  
+Praveen Ancha (Tech Lead),  
+Amrutha Hari (Tech Lead),  
+Anjali Choudhary,  
+Aditya Valluri,  
+Kartik,  
+Mona Sree Muppala,  
+Niraj Patil,  
+Raksha Mohan,  
+Rithik Shetty,  
+Sachin Bajpai,  
+Sanjana Cheripelly,  
+Simran Thakuri,  
+Steven Paul,  
+Sushmitha  
+
+### 2. Topics Discussed:  
+• Team Introductions: Each member presented their background and tech stack so that they can be mapped to features aligned with their skills.  
+• Move to Feature-Based Ownership: The team is moving away from issue-based work to feature-based ownership. Two product managers will be assigned per feature and will own it end to end through to the MVP date.  
+• Product Ownership Expectations: Members to review the product in production and the MVP 1.0 GitHub issues, then nominate themselves for the features they wish to own and discuss with the Tech Lead.  
+• Feature Delivery Script: Every feature requires a complete end-to-end definition before development - BRD, business and testing use cases, testing team sign-off, engineering estimate and commitment, deployment plan and dependencies.  
+• Sprint Commitment: Two P0 features requested for the next two-week sprint, equal to ten working days.  
+• Requirement Standard: A requirement shared by Rao is to be used as the standard template and circulated to the team.  
+• Collaboration Model: Product Managers to work hand in hand with Business Analysts on BRD review, then walk the requirements through with the engineering team, validate, test and demo.  
+• Communication: Slack access confirmed across the team.  
+• Upskilling Initiative: A technical product management curriculum to be defined, with members volunteering to present topics in sessions over the next 15 to 30 days.  
+
+### 3. To Do:  
+• Durga and Vishwanath to record each member's name and tech stack.  
+• Praveen to map product managers to features based on their stated tech stack and interest.  
+• Praveen to circulate the feature and issue list and ask members to nominate themselves.  
+• Praveen to share Rao's requirement as the standard template for the team.  
+• All members to review the product in production and the MVP 1.0 GitHub issues.  
+• All members to nominate themselves for features and discuss with the Tech Lead.  
+• Product Managers to prepare the end-to-end script for their assigned features - BRD, use cases, testing sign-off, engineering estimate and dependencies.  
+• Praveen to schedule a single-topic discussion with the Business Analyst, Project Manager, Product Owner and engineering lead, allowing three days for each team to return their approach.  
+• Praveen to confirm scope with the backend team given existing dependencies across issues.  
+• Praveen to define the technical product management curriculum and collect topic volunteers.  
+• All members to familiarize themselves with the repository guidelines, branching strategy and CI/CD pipeline.   
+
+</details>
+
+
+<details>
 <summary>Meeting - 08/20/2026</summary>
 
 ### Date & Time:  
