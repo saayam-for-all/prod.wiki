@@ -3,7 +3,6 @@
 | Module / Feature Group | Page / Screen/Feature | Priority Level | BA Repo Issue ID | Product Managers | Project Managers | Business Analysts (BA) | UX Designer | Webapp Developer | QA / Tester | Microservices / Backend | Database Team | ETA |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Integration with Google | Login page/Signup | P1 | [#67](https://github.com/saayam-for-all/ba/issues/67) | Sachin Bajpai | Foram Raiyani | Mrinalini De | - | Rashmi, Parva Shah | Vyshnavi Kothakota | - | Tanvi Mahajan | Dev Completed |
-| Integration with Amazon | Login page/Sign up | P1 | [#70](https://github.com/saayam-for-all/ba/issues/70) | Dhruv Mane | Subhash Appari | Sreekish | - | Rashmi, Parva Shah | Nirupama Vadapalli | Krishna | Tanvi Mahajan | TBD |
 | Integration with LinkedIn | Login page/Sign up | P1 | [#69](https://github.com/saayam-for-all/ba/issues/69) | Shambhavi Satish Patil | Prashanna Prasai, Jeevan Deep Borugadda ,Girithej Naidu | Priyanka Singh | - | Rashmi, Vishal Panchal | Nirupama Vadapalli | Rashmi Bilaskar | Tanvi Mahajan | TBD |
 | User Management | EU and Non-EU user creation & replication | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD |
 | Notifications | Volunteer Match | P0 | [#40](https://github.com/saayam-for-all/ba/issues/40) | Tanmay Burhade | Shre Anchanaa Vanta Santhan | Nisha Gawde | - | Sumeetha Kota | Namrata Joshi | Volunteer(TBD), Request(-) | Arup Chauhan, Jasmitha Akurathi | 30-Mar-2026 |
@@ -16,5 +15,4 @@
 | Request Details | Volunteers (Helping volunteers) | P0 | [#66](https://github.com/saayam-for-all/ba/issues/66) | Shambhavi Satish Patil | Bhumi Kakade | Harshini Balam | - | Kousalya Kadimella, Bharathi Ranga | Vasu dev Akula | Volunteer(TBD), Request(-) | Vikashini Sabarinathan | Mar 30, 2026 |
 | Volunteer Matching | Remote & In-Person Matching | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD |
 | Workflow | Complete StepFunction support | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD |
-| Communication | WhatsApp (text, call, video) | P1 | [#72](https://github.com/saayam-for-all/ba/issues/72) | Anirudh Kakumani | TBD | Sohail Ali Jafar | - | Sushmitha Yeddula | Sriharsha Kotamarthi | Sugandha | TBD | Completed |
 | Communication | Zoom Integration | P2 | [#80](https://github.com/saayam-for-all/ba/issues/80) | Simran Thakuri | Pallavi Sonawane | Kalpana Santhanam | Sushmitha Yedudula | Nikhitha Muthukar | Vasu dev Akula | Sugandha | TBD | TBD |
