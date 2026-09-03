@@ -6,6 +6,42 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 
 <details>
+<summary>Meeting - 09/03/2026</summary>
+
+### Date & Time:  
+•  03-Sep-2026, 2PM PST 
+
+### 1. Meeting Attendees:  
+Durga Venkata Sai Sri Kasagana (Project Manager),  
+Vishwanath Patil (Project Manager),  
+Praveen Ancha (Tech Lead),  
+Aditya Valluri (Product Management Lead),  
+Anjali Choudhary (Executive),  
+Dhruv Mane,  
+Raksha Mohan,  
+Sanjana Cheripelly  
+
+### 2. Topics Discussed:  
+• Role Updates: Anjali Choudhary, Tanmay Pathak and Amrutha Hari promoted to Executives. Mona Sree and Aditya Valluri promoted to Team Leads and will lead the Thursday calls. Praveen Ancha promoted to the Confidants group.  
+• Notifications & Volunteer Matching (ba#39, ba#40, ba#41, ba#42): Three of the four assigned Business Analysts have not responded.  
+• Third-Party SSO (ba#67 to ba#70): Blocked. Logging in via SSO on an existing account creates a duplicate database entry instead of linking to the existing record. Backend architecture fix required; BA team cannot provide a timeline until it is resolved.  
+• Role-Based Dashboards (ba#17 to ba#21): Coordination underway between assigned product managers. Business Analysts yet to respond. No blockers at present.  
+• Profile & Identity Management and Request Lifecycle: Coordination in progress across co-owners; Business Analyst outreach pending.  
+• Business Analyst Responsiveness: Common blocker across all feature domains. Unresponsive BAs to be listed and escalated to the BA leads via Renuka Challa.  
+• BRD Standard: BRDs must be detailed enough for an engineer to begin development directly from the document without further clarification.  
+• Co-Ownership: Under feature-based ownership, where one product manager is unavailable the co-owner collaborates with the BAs and carries the feature forward.  
+
+### 3. To Do:  
+• All feature owners to list unresponsive Business Analysts and post on Slack for escalation to the BA leads.  
+• Aditya Valluri to contact Renuka Challa regarding Business Analyst responsiveness.
+• Durga to contact the BA project manager to unblock unanswered product manager messages.  
+• Backend team to resolve the duplicate-entry database issue blocking SSO integration and share a timeline.  
+• All feature owners to draft detailed BRDs and confirm an ETA and execution flow with their BA, QA and engineering contacts.  
+
+</details>
+
+
+<details>
 <summary>Meeting - 08/27/2026</summary>
 
 ### Date & Time:  
