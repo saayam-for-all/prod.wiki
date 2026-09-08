@@ -3,6 +3,7 @@
 | Module / Feature Group | Page / Screen/Feature | Priority Level | BA Repo Issue ID | Product Managers | Project Managers | Business Analysts (BA) | UX Designer | Webapp Developer | QA / Tester | Microservices / Backend | Database Team | ETA |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Integration with Google | Login page/Signup | P1 | [#67](https://github.com/saayam-for-all/ba/issues/67) | Sachin Bajpai | Foram Raiyani | Mrinalini De | - | Rashmi, Parva Shah | Vyshnavi Kothakota | - | Tanvi Mahajan | Dev Completed |
+| Integration with Facebook |  | |  |  |  |  | - |  |  | - |  |  |
 | Integration with LinkedIn | Login page/Sign up | P1 | [#69](https://github.com/saayam-for-all/ba/issues/69) | Shambhavi Satish Patil | Prashanna Prasai, Jeevan Deep Borugadda ,Girithej Naidu | Priyanka Singh | - | Rashmi, Vishal Panchal | Nirupama Vadapalli | Rashmi Bilaskar | Tanvi Mahajan | Dev completed |
 | User Management | EU and Non-EU user creation & replication | TBD | TBD | TBD | TBD | TBD | TBD | Backend only task| TBD | TBD | TBD | TBD |
 | Notifications | Volunteer Match | P0 | [#40](https://github.com/saayam-for-all/ba/issues/40) | Tanmay Burhade | Shre Anchanaa Vanta Santhan | Nisha Gawde | - | Mostly backend | Namrata Joshi | Volunteer(TBD), Request(-) | Arup Chauhan, Jasmitha Akurathi | 30-Mar-2026 |
