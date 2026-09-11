@@ -6,6 +6,49 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 
 <details>
+<summary>Meeting - 09/10/2026</summary>
+
+### Date & Time:  
+•  10-Sep-2026, 2PM PST 
+
+### 1. Meeting Attendees:  
+Durga Venkata Sai Sri Kasagana (Project Manager),  
+Vishwanath Patil (Project Manager),  
+Praveen Ancha (Confidant),  
+Mona Sree Muppala (Team Lead),  
+Aditya Valluri (Team Lead),  
+Amrutha Hari (Executive),  
+Renuka Challa (BA Lead, guest),  
+Dhruv Mane,  
+Karthik,  
+Rhea Morris,  
+Rithik Shetty,  
+Sachin Bajpai,  
+Siddharth Kamath,  
+Steven Paul  
+
+### 2. Topics Discussed:  
+• New Joiners: Rhea Morris and Siddharth Kamath introduced themselves and are awaiting task assignment.  
+• Authentication (ba#54, #55): Mona Sree reported the Login page BRD was closed by the BA, but Praveen confirmed development and QA testing are still in progress. Karthik is reviewing the Sign-Up page on mobile.  
+• Notifications & Volunteer Matching (ba#39 to #42): Aditya Valluri reported one of four BAs responded; BRD posted and under review, ETA pending.  
+• Profile & Identity Management (ba#44 to #53): Steven Paul reported one BA responded with the BRD for ba#50. The BA for ba#47 has left the organization, and contacts for ba#48, #49 and #52 could not be located.  
+• Help Request Creation (ba#29, #50): Rithik Shetty reported BRDs are nearing completion with the BAs.  
+• Platform Navigation (ba#57): Sachin Bajpai reported the assigned BA has not responded; he and Anjali Choudhary are working the issue.  
+• BA Responsiveness: Renuka Challa confirmed the BA leads are reviewing the flagged names and checking which BAs remain active.  
+• Feature Assignment Sheet: Praveen Ancha asked Mona Sree and Aditya Valluri to revamp the sheet and reassign tasks.  
+• Escalation Path: Praveen Ancha confirmed queries go to Team Leads first, then Project Managers, then Executives, with Slack as the primary channel. 
+ 
+### 3. To Do:  
+• All members to post names of unresponsive BAs on Slack for escalation to the BA leads.  
+• Mona Sree to follow up with the BA and QA teams on the Login page test cases from Monday.  
+• Mona Sree and Aditya Valluri to revamp the feature assignment sheet and reassign tasks.  
+• Team leads & Praveen Ancha to assign tasks to the new joiners and circulate the Slack access sheet.  
+• All members to complete the weekly timesheet.  
+
+</details>
+
+
+<details>
 <summary>Meeting - 09/03/2026</summary>
 
 ### Date & Time:  
