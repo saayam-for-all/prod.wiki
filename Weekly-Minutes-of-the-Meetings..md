@@ -6,6 +6,51 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 
 <details>
+<summary>Meeting - 09/17/2026</summary>
+
+### Date & Time:  
+•  17-Sep-2026, 2PM PST 
+
+### 1. Meeting Attendees:  
+Durga Venkata Sai Sri Kasagana (Project Manager),  
+Praveen Ancha (Confidant),  
+Aditya Sree Krishna Valluri (Team Lead),  
+Mona Sree Muppala (Team Lead),  
+Amrutha Hari (Executive),  
+Anjali Choudhary (Executive),  
+Atharv Dabadgaonkar,  
+Rhea Morris,  
+Rithik Diwakar Shetty,  
+Sachin Bajpai,  
+Sai Shruthi Sridhar (Team Lead),  
+Sanjana Soudamini Cheripelly,  
+Siddharth Kamath,  
+Simran Thakuri,  
+Steven Saji Paul  
+
+### 2. Topics Discussed:  
+• Task Reassignment: Aditya Valluri and Mona Sree are redistributing issues to balance workload after recent joiners, with new assignments due by tomorrow.  
+• Buddy System: Experienced product managers will guide new joiners. Steven Saji Paul will mentor two new PMs across his assigned issues in a guidance capacity.  
+• Google SSO (ba#67): Mona Sree reported errors found during manual testing and will check with the dependent teams.  
+• Breadcrumbs UI (ba#57): Anjali Choudhary reported the BRD and user journey are complete; awaiting QA.  
+• Request Details: Amrutha Hari is reviewing existing BRDs while her assigned BAs remain unreachable.  
+• Profile & Identity Management: Steven Saji Paul flagged a conflict on ba#50 where the BA reports no blockers but GitHub shows one.  
+• Dashboards: Simran Thakuri confirmed prod#111 is closed with BA sign-off.  
+• Help Request Creation: Rithik Diwakar Shetty reported the ba#29 BRD is awaiting BA review and the ba#50 BRD is in progress.  
+• Login Page: Praveen Ancha set completion by end of next week as the target, noting it is blocking MVP 1.0 progress.  
+• BA Contact List: Aditya Valluri has asked Renuka Challa for a confirmed list of active and departed BAs.  
+
+### 3. To Do:  
+• Team leads to complete task reassignment and share the updated feature sheet with all members.  
+• Mona Sree to raise a detailed bug report for the login page errors on GitHub and share with the QA lead.  
+• Login Page: Completion by end of next week as the target.  
+• Steven Saji Paul to send Mona Sree the list of unresponsive BAs.  
+• Aditya Valluri to follow up with Renuka Challa on the active BA list.  
+
+</details>
+
+
+<details>
 <summary>Meeting - 09/10/2026</summary>
 
 ### Date & Time:  
