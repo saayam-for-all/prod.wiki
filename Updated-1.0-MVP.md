@@ -14,6 +14,6 @@
 | Request Details | AI Chat (Formerly More Information) | P1 | [#25](https://github.com/saayam-for-all/ba/issues/25) | Steven Saji Paul | Nikhil Rajavarthanan | Pratik Mahajan | - | Dev complete | Nirupama Vadapalli | - | Jasmitha Akurathi | Dev complete |
 | Become a Volunteer | Volunteer promotion (Review step) | TBD | https://github.com/saayam-for-all/ba/issues/87 | TBD | TBD | Ankita | TBD | Priyanka Wani | TBD | TBD | TBD | TBD |
 | Request Details | Volunteers (Helping volunteers) | P0 | [#66](https://github.com/saayam-for-all/ba/issues/66) | Shambhavi Satish Patil | Bhumi Kakade | Harshini Balam | - | Kousalya Kadimella| Vasu dev Akula | Volunteer(TBD), Request(-) | Vikashini Sabarinathan | Mar 30, 2026 |
-| Volunteer Matching | Remote & In-Person Matching | TBD | https://github.com/saayam-for-all/ba/issues/88 | TBD | TBD | Prashuna Tamang | TBD | Backend only | TBD | TBD | TBD | TBD |
-| Workflow | Complete StepFunction support | TBD | https://github.com/saayam-for-all/ba/issues/89 | TBD | TBD | Akshay Kumar Palepu | TBD | Backend only | TBD | TBD | TBD | TBD |
+| Volunteer Matching | Remote & In-Person Matching | TBD | https://github.com/saayam-for-all/ba/issues/88 | TBD | TBD | Nihar Padhye | TBD | Backend only | TBD | TBD | TBD | TBD |
+| Workflow | Complete StepFunction support | TBD | https://github.com/saayam-for-all/ba/issues/89 | TBD | TBD | Ayushi Desai | TBD | Backend only | TBD | TBD | TBD | TBD |
 | Communication | Zoom Integration | P2 | [#80](https://github.com/saayam-for-all/ba/issues/80) | Simran Thakuri | Pallavi Sonawane | Kalpana Santhanam | Sushmitha Yedudula | Nikhitha Muthukar | Vasu dev Akula | Sugandha | TBD | TBD |
