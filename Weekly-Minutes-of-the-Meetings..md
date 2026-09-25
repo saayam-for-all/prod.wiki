@@ -6,6 +6,57 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 
 <details>
+<summary>Meeting - 09/24/2026</summary>
+
+### Date & Time:  
+•  24-Sep-2026, 2PM PST 
+
+### 1. Meeting Attendees:  
+Durga Venkata Sai Sri Kasagana (Project Manager),  
+Vishwanath Patil (Project Manager),  
+Praveen Ancha (Confidant),  
+Anjali Choudhary (Executive),  
+Amrutha Hari (Executive),  
+Tanmay Pathak (Executive),  
+Aditya Sree Krishna Valluri (Team Lead),  
+Mona Sree Muppala (Team Lead),  
+Sai Shruthi Sridhar (Team Lead),  
+Kartik Prashant Dashasahastra,  
+Neha Rajesh Vedak,  
+Nivedita Bharti,  
+Raksha Mohan,  
+Rhea Morris,  
+Rithik Diwakar Shetty,  
+Sachin Bajpai,  
+Sahiti Sowmya Tadepally,  
+Sanjana Soudamini Cheripelly,  
+Shraddha Jadhav,  
+Simran Thakuri,  
+Steven Saji Paul   
+
+### 2. Topics Discussed:  
+• Profile and Identity (ba#44 - #48): Steven Saji Paul reported ba#44 testing ETA of 30 September; the ba#45 BA has been replaced, ba#46 and ba#48 BAs are unresponsive, and the ba#47 BA has left the organisation.  
+• Profile and Identity (ba#49 - #53): Sahiti Sowmya Tadepally reported ba#49 blocked by a linked implementation issue, ba#50 QA complete but blocked on the skill-matching table, ba#51 in review, ba#52 in development, and ba#53 without an assigned BA.  
+• Identity Document (ba#47): Tanmay Pathak confirmed the BRD, user flow and documentation are complete, and the code is in review; only the production push remains.  
+• Volunteer Onboarding (ba#30 - #33): Tanmay Pathak confirmed ba#31 is closed and that the owner names on ba#30, #32 and #33 were recorded in error.  
+• Help Request Creation (ba#27 - #29, #63 - #65): Rithik Diwakar Shetty reported the ba#29 BRD is complete pending QA confirmation. ba#63 and ba#64 reassigned to Nivedita Bharti.  
+• Dashboards (ba#17 - #21): Sanjana Soudamini Cheripelly reported the ba#20 BRD and flow are complete, and that ba#17 and ba#18 may need to be merged.  
+• Notifications and Volunteer Matching (ba#39 - #42): Aditya Sree Krishna Valluri reported three of four BAs unresponsive, with ba#41 blocked on backend integration.  
+• Third-Party SSO (ba#67 - #70): Mona Sree Muppala reported ba#67 closed and moving to testing, ba#68 under testing, ba#69 pending manual verification, and ba#70 moved to the next sprint.  
+• Cross-Functional Coordination: Tanmay Pathak recommended each product manager form a working group with their BA, developers and QA, with a short weekly scrum.  
+
+### 3. To Do:  
+• Team Leads to request a BA for ba#53 and correct the ba#30, #32 and #33 assignments on the feature sheet.  
+• Steven Saji Paul to collect the ba#47 documentation from Tanmay Pathak and follow up on the production push.  
+• Nivedita Bharti to take lead on ba#63 and ba#64.  
+• Sanjana Soudamini Cheripelly to confirm with both BAs whether ba#17 and ba#18 can be merged.  
+• Mona Sree Muppala to complete manual verification on ba#69 and update the sheet for ba#70.  
+• All members form a working group with their BA, developers and QA for each assigned issue.    
+
+</details>
+
+
+<details>
 <summary>Meeting - 09/17/2026</summary>
 
 ### Date & Time:  
