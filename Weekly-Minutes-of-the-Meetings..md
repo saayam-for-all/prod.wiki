@@ -6,6 +6,59 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 
 <details>
+<summary>Meeting - 10/01/2026</summary>
+
+### Date & Time:  
+•  01-Oct-2026, 2PM PST 
+
+### 1. Meeting Attendees:  
+Durga Venkata Sai Sri Kasagana (Project Manager),  
+Vishwanath Patil (Project Manager),  
+Praveen Ancha (Confidant),  
+Tanmay Pathak (Executive),  
+Mona Sree Muppala (Team Lead),  
+Sai Shruthi Sridhar (Team Lead),  
+Anikait Targolli,  
+Atharv Dabadgaonkar,  
+Harsh Sharma,  
+Kartik Prashant Dashasahastra,  
+Neha Rajesh Vedak,  
+Nivedita Bharti,  
+Raksha Mohan,  
+Rhea Morris,  
+Rithik Diwakar Shetty,  
+Sachin Bajpai,  
+Sahiti Sowmya Tadepally,  
+Sanjana Soudamini Cheripelly,  
+Shraddha Jadhav,  
+Siddharth Kamath,  
+Simran Thakuri,  
+Steven Saji Paul  
+
+### 2. Topics Discussed:  
+• Authentication (ba#55, #56): Kartik Prashant reported ba#56 confirmed complete by the BA; Siddharth Kamath reported both awaiting QA.  
+• Profile and Identity (ba#44 - #53): Steven Saji Paul reported ba#50 closed, ba#51 documentation complete with development unassigned, and ba#44, #46 and #47 blocked on API and QA dependencies. Sahiti Sowmya Tadepally reported ba#52 on hold and ba#53 without an assigned BA.  
+• Volunteer Onboarding (ba#30 - #33): Neha Rajesh Vedak reported ba#31 development and testing complete. Simran Thakuri reported ba#32 complete with one bug pending, and ba#33 blocked on an unassigned developer.  
+• Help Request Creation (ba#27 - #29, #63 - #65): Rithik Diwakar Shetty reported ba#29 BRD submitted and awaiting QA. Nivedita Bharti reported ba#64 BRD and test cases complete, with ba#63 and ba#65 blocked on dependencies.  
+• Request Details Lifecycle (ba#22 - #26, #62): Raksha Mohan reported BRDs in progress for ba#25 and ba#26. Atharv Dabadgaonkar reported ba#26 and ba#62 progressing after a BA replacement.  
+• Dashboards (ba#17 - #21): Sai Shruthi Sridhar raised merging ba#17 and ba#18, and reported ba#19 blocked on the developer team and API.  
+• Notifications (ba#39 - #42): Sai Shruthi Sridhar reported ba#39 UX and UI complete in PR 865 but blocked on the backend notification API.  
+• SSO and Navigation (ba#57, #67 - #70): Sachin Bajpai reported ba#67 under development and ba#68 blocked on database and backend. Praveen Ancha moved ba#70 to release 1.2.  
+• Definition of Done: Praveen Ancha set the standard that user flows, test cases against the BRD, and text must all be verified before closing an issue.  
+• Standards: Praveen Ancha confirmed Slack as the primary channel, with all issue updates posted directly to the GitHub issue, and new features added as P1 using the PR template.  
+
+### 3. To Do:  
+• Steven Saji Paul and Sahiti Sowmya Tadepally to split their ten issues evenly.  
+• Mona Sree Muppala to review whether ba#17 and ba#18 can be merged.  
+• Mona Sree Muppala to compile a list of blockers by team and share it with the Project Managers.  
+• Project Managers to work with the engineering teams to clear blockers ahead of MVP 1.0.  
+• All members to post task updates and BA responses directly on the GitHub issues.  
+• Mona Sree Muppala to circulate the PR template for user research and competitor analysis.    
+
+</details>
+
+
+<details>
 <summary>Meeting - 09/24/2026</summary>
 
 ### Date & Time:  
