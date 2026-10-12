@@ -6,6 +6,57 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 
 <details>
+<summary>Meeting - 10/08/2026</summary>
+
+### Date & Time:  
+•  08-Oct-2026, 2PM PST 
+
+### 1. Meeting Attendees:  
+Durga Venkata Sai Sri Kasagana (Project Manager),  
+Vishwanath Patil (Project Manager),  
+Praveen Ancha (Confidant),  
+Anjali Choudhary (Executive),  
+Amrutha Hari (Executive),  
+Mona Sree Muppala (Team Lead),  
+Steven Saji Paul (Team Lead),  
+Atharv Dabadgaonkar,  
+Harsh Sharma,  
+Kartik Prashant Dashasahastra,  
+Neha Rajesh Vedak,  
+Nivedita Bharti,  
+Raksha Mohan,  
+Rhea Morris,  
+Riyush Motwani,  
+Sachin Bajpai,  
+Sahiti Sowmya Tadepally,  
+Shraddha Jadhav,  
+Siddharth Kamath  
+
+
+### 2. Topics Discussed:  
+• Role Update: Steven Saji Paul promoted to Team Lead, announced by Anjali Choudhary and Praveen Ancha.  
+• Authentication (ba#55, #56): Siddharth Kamath reported test cases not passed and no response from QA.  
+• Profile and Identity (ba#44 - #53): Steven Saji Paul reported ba#45 and ba#51 awaiting developer assignment and ba#47 PR 184 awaiting review. Shraddha Jadhav reported ba#46 blocked on a backend API dependency.  
+• Sign Off Page (ba#53): Steven Saji Paul confirmed the replacement BA has also left. ba#53 blocks ba#63 and ba#65.  
+• Volunteer Onboarding (ba#30 - #33): Neha Rajesh Vedak reported no developers assigned for ba#30, #32 and #33.  
+• Request Details Lifecycle (ba#22 - #26, #66): Raksha Mohan reported ba#22 waiting on the Geospatial team with no ETA. Amrutha Hari reported ba#25 in final testing and ba#66 without a developer.  
+• Dashboards (ba#17 - #21): Rhea Morris reported ba#19 merged with test and awaiting updates.  
+• Notifications (ba#39 - #42): Harsh Sharma, newly assigned, reported ba#39 and ba#41 awaiting backend APIs.  
+• Third-Party SSO (ba#67 - #69): Mona Sree Muppala reported ba#67 passing all test cases, ba#68 with failures, and ba#69 closed pending a QA report.  
+• Escalation Hierarchy: Anjali Choudhary set the BA escalation order as Deepika, then Onam, then Renuka Challa, with BA leads tagged in the Slack channel rather than contacted directly.  
+
+### 3. To Do:  
+• All members to complete the blocker sheet, naming the team the developer is needed from for every unassigned issue.  
+• Nivedita Bharti to lead on securing a replacement BA for ba#53.  
+• Mona Sree Muppala to request the QA report for ba#69.  
+• Harsh Sharma to schedule a handover call with Sai Shruthi Sridhar on ba#39 to #42.  
+• Steven Saji Paul to run a handover session with Riyush Motwani.  
+• Anjali Choudhary to post the points of contact and escalation hierarchy on the Slack MVP channel.  
+
+</details>
+
+
+<details>
 <summary>Meeting - 10/01/2026</summary>
 
 ### Date & Time:  
