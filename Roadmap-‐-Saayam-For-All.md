@@ -64,7 +64,21 @@ Users can now authenticate, request help, volunteer, and manage profiles.
 
 ---
 
-## Release 1.0 — August 15, 2027
+## Release 0.5 — July 4, 2027
+
+Expansion of 1.0 MVP with additional features for help requests,
+organizations, and communication. 
+
+### Key Highlights
+- Beneficiaries create help requests for others.
+- Integrating organization information that can help
+resolve help requests.
+- Integration of Volunteers tab. 
+- Integration of zoom for effective communication.
+
+---
+
+## Release 1.0 — March 14, 2027
 
 A major expansion focusing on mobility, scale, and automation.
 
@@ -79,7 +93,7 @@ A major expansion focusing on mobility, scale, and automation.
 
 ---
 
-## Release 2.0 — December 25, 2027
+## Release 2.0 — August 31, 2027
 
 This release focuses on communication, community, and advanced collaboration.
 
