@@ -5,7 +5,7 @@ Each milestone focuses on expanding features, improving user experience, and pre
 
 ---
 
-<img width="1920" height="1080" alt="Release Roadmap Updated" src="https://github.com/user-attachments/assets/9d0daf5f-ed45-46d8-b058-3180329d478e" />
+<img width="900" height="500" alt="Release Roadmap Updated" src="https://github.com/user-attachments/assets/9d0daf5f-ed45-46d8-b058-3180329d478e" />
 
 
 ---
