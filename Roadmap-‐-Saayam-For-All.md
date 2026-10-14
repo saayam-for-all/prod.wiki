@@ -4,8 +4,8 @@ This roadmap outlines how the Saayam For All platform will evolve through multip
 Each milestone focuses on expanding features, improving user experience, and preparing the platform for global adoption.
 
 ---
-<img width="900" height="550" alt="Release Roadmap" src="https://github.com/user-attachments/assets/c9d9b1d6-af94-4991-8b61-5c98b1891700" />
 
+<img width="1920" height="1080" alt="Release Roadmap Updated" src="https://github.com/user-attachments/assets/9d0daf5f-ed45-46d8-b058-3180329d478e" />
 
 
 ---
@@ -78,7 +78,7 @@ resolve help requests.
 
 ---
 
-## Release 1.0 — March 14, 2027
+## Release 1.0 — December 14, 2027
 
 A major expansion focusing on mobility, scale, and automation.
 
@@ -93,7 +93,7 @@ A major expansion focusing on mobility, scale, and automation.
 
 ---
 
-## Release 2.0 — August 31, 2027
+## Release 2.0 — July 31, 2028
 
 This release focuses on communication, community, and advanced collaboration.
 
