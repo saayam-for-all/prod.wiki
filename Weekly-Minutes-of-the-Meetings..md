@@ -6,6 +6,58 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 
 <details>
+<summary>Meeting - 10/15/2026</summary>
+
+### Date & Time:  
+•  15-Oct-2026, 2PM PST 
+
+### 1. Meeting Attendees:  
+Durga Venkata Sai Sri Kasagana (Project Manager),  
+Vishwanath Patil (Project Manager),  
+Praveen Ancha (Confidant),  
+Anjali Choudhary (Executive),  
+Amrutha Hari (Executive),  
+Mona Sree Muppala (Executive),  
+Sai Shruthi Sridhar (Team Lead),  
+Atharv Dabadgaonkar,  
+Bhavya Samtani,  
+Harsh Sharma,  
+Kartik Prashant Dashasahastra,  
+Mahek Manani,  
+Neha Rajesh Vedak,  
+Raksha Mohan,  
+Rithik Diwakar Shetty,  
+Riyush Motwani,  
+Sahiti Sowmya Tadepally,  
+Sanjana Soudamini Cheripelly,  
+Shraddha Jadhav,  
+Siddharth Kamath,  
+Simran Thakuri  
+
+### 2. Topics Discussed:  
+• Authentication: ba#54 closed and deployed, pending verification. ba#55 and ba#56 blocked on an unresponsive QA.  
+• Profile and Identity: ba#46 awaiting the microservice API with a PR raised. No developers assigned to ba#49, ba#51 or ba#52.  
+• Volunteer Onboarding: ba#31 testing complete with minor bugs. ba#30, ba#32 and ba#33 still await developer assignment.  
+• Help Request Creation: ba#27 BRD posted and awaiting QA. ba#29 under revision after QA comments.  
+• Request Details Lifecycle: ba#25 and ba#62 returned to development after failing QA, closure expected within a week.  
+• Dashboards: ba#17 and ba#18 overlap resolved with an updated BRD in progress; an API developer is now assigned to ba#20.  
+• Third-Party SSO: ba#67 and ba#69 closed pending final BRD verification; ba#68 has two failing test cases.  
+• Roles and Assignment: Leads and executives move to a supervisory role. Issues were capped at two people each, with an audit of all 44 issues starting Monday at five per day.    
+
+### 3. To Do:  
+• Authentication: ba#54 closed and deployed, pending verification. ba#55 and ba#56 blocked on an unresponsive QA.  
+• Profile and Identity: ba#46 awaiting the microservice API with a PR raised. No developers assigned to ba#49, ba#51 or ba#52.  
+• Volunteer Onboarding: ba#31 testing complete with minor bugs. ba#30, ba#32 and ba#33 still await developer assignment.  
+• Help Request Creation: ba#27 BRD posted and awaiting QA. ba#29 under revision after QA comments.  
+• Request Details Lifecycle: ba#25 and ba#62 returned to development after failing QA, closure expected within a week.  
+• Dashboards: ba#17 and ba#18 overlap resolved with an updated BRD in progress; an API developer is now assigned to ba#20.  
+• Third-Party SSO: ba#67 and ba#69 closed pending final BRD verification; ba#68 has two failing test cases.  
+• Roles and Assignment: Leads and executives move to a supervisory role. Issues were capped at two people each, with an audit of all 44 issues starting Monday at five per day.    
+
+</details>
+
+
+<details>
 <summary>Meeting - 10/08/2026</summary>
 
 ### Date & Time:  
