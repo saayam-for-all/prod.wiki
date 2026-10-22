@@ -6,6 +6,47 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 
 <details>
+<summary>Meeting - 10/22/2026</summary>
+
+### Date & Time:  
+•  22-Oct-2026, 2PM PST 
+
+### 1. Meeting Attendees:  
+Durga Venkata Sai Sri Kasagana (Project Manager),  
+Praveen Ancha (Confidant),  
+Anjali Choudhary (Executive),  
+Mona Sree Muppala (Executive),  
+Sai Shruthi Sridhar (Team Lead),  
+Sanjana Soudamini Cheripelly (Team Lead),  
+Steven Saji Paul (Team Lead),  
+Bhavya Samtani,  
+Raksha Mohan,  
+Rhea Morris,  
+Riyush Motwani,  
+Sachin Bajpai,  
+Siddharth Kamath  
+
+### 2. Topics Discussed:  
+• Authentication: ba#54 completed and closed. ba#55 blocked after the assigned QA left; a replacement is being arranged.  
+• Profile and Identity: ba#45 in progress. ba#52 unblocked with a developer now assigned.  
+• Request Details Lifecycle: ba#22 blocked as the Geospatial team has been dissolved and needs reforming. ba#25 delayed after the assigned developer left.  
+• Dashboards: ba#19 and ba#21 awaiting developer updates.  
+• Notifications: ba#39 to ba#42 unchanged, with no response from QA or developers despite follow-ups.  
+• Third-Party SSO: ba#67 has no blockers and ba#69 is closed. ba#68 still blocked on database and backend issues.  
+• BRD Updates: Several BRDs remain outdated. The standard template was shared in Slack, and no responses have been received since.  
+• Team Changes: Five members confirmed as leaving. Tasks to be reassigned with issue loads rebalanced rather than wholesale reassignment.      
+
+### 3. To Do:  
+• All product managers review and update their BRDs against the shared template.  
+• Team Leads to reassign tasks from departing members and rebalance issue loads.  
+• Raksha Mohan to coordinate with the BA and developer team on ba#22.  
+• Sachin Bajpai to follow up on the ba#68 database and backend blockers.  
+• Sai Shruthi Sridhar to share task details and GitHub access with new joiners.      
+
+</details>
+
+
+<details>
 <summary>Meeting - 10/15/2026</summary>
 
 ### Date & Time:  
