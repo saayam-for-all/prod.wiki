@@ -6,6 +6,49 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 
 <details>
+<summary>Meeting - 10/29/2026</summary>
+
+### Date & Time:  
+•  29-Oct-2026, 2PM PST 
+
+### 1. Meeting Attendees:  
+Durga Venkata Sai Sri Kasagana (Project Manager),  
+Praveen Ancha (Confidant),  
+Anjali Choudhary (Executive),  
+Amrutha Hari (Executive),  
+Mona Sree Muppala (Executive),  
+Tanmay Pathak (Executive),  
+Sai Shruthi Sridhar (Team Lead),  
+Steven Saji Paul (Team Lead),  
+Atharv Dabadgaonkar,  
+Mahek Manani,  
+Rhea Morris,  
+Riyush Motwani,  
+Sahiti Sowmya Tadepally,  
+Shreya Shinde,  
+Simran Thakuri  
+
+### 2. Topics Discussed:  
+• Profile and Identity: ba#44 close to closure pending one bug fix. ba#45 blocked as the assigned developer has been unresponsive for two weeks. ba#52 awaiting QA assignment.  
+• Profile and Identity (ba#49, #51): ba#49 BRD and initial test cases prepared, code with Kalpana for review. ba#51 backend API integration and database work still pending, no ETA.  
+• Volunteer Onboarding: ba#30 with QA and close to closure. ba#31 has a bug with an unresponsive developer. ba#33 developer assigned but has declined the issue, so reassignment is needed.  
+• Request Details Lifecycle: ba#66 awaiting further functional requirements from the BA. ba#26 and ba#66 BRDs need restructuring and additional content to meet the template.  
+• Dashboards: ba#20 and ba#21 BAs unresponsive. ba#19 has a QA being assigned.  
+• BRD Review: Every product manager is to walk through their BRD against the shared template. Several BRDs remain in the older format or were written as PRDs.  
+• Ownership Expectations: Praveen Ancha confirmed product managers must verify features on the test site themselves rather than relying on BA updates and are responsible for drafting the requirement documents.  
+• Delivery Target: Each team is to be assigned a product manager responsible for delivering their feature by December.  
+
+### 3. To Do:  
+• All product managers to update their BRDs against the template by next week; no extensions will be given.  
+• All product managers verify their assigned features on the test site and confirm the BRD matches what is implemented.  
+• Simran Thakuri to share the ba#33 developer details in the group for reassignment.  
+• Atharv Dabadgaonkar to restructure the ba#26 and ba#66 BRDs and confirm ownership of ba#62.  
+• All members review the updated assignment sheet and contact their BAs for status.     
+
+</details>
+
+
+<details>
 <summary>Meeting - 10/22/2026</summary>
 
 ### Date & Time:  
