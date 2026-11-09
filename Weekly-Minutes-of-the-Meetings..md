@@ -6,6 +6,51 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 
 <details>
+<summary>Meeting - 11/05/2026</summary>
+
+### Date & Time:  
+•  05-Nov-2026, 2PM PST 
+
+### 1. Meeting Attendees:  
+Vishwanath Patil (Project Manager),  
+Praveen Ancha (Confidant),  
+Anjali Choudhary (Executive),  
+Amrutha Hari (Executive),  
+Tanmay Pathak (Executive),  
+Sai Shruthi Sridhar (Team Lead),  
+Sanjana Soudamini Cheripelly (Team Lead),  
+Steven Saji Paul (Team Lead),  
+Atharv Dabadgaonkar,  
+Bhavya Samtani,  
+Harsh Sharma,  
+Mahek Manani,  
+Riyush Motwani,  
+Salman Talha Mohammad,  
+Shreya Shinde,  
+Siddharth Kamath  
+
+### 2. Topics Discussed:  
+• Feature Ownership: Nine feature groups created each with one or two product managers owning the feature end to end through MVP 1.0 delivery. The updated assignment sheet was reworked and will be shared with the team.  
+• Authentication: ba#55 and ba#56 BRDs updated. 12 test cases executed with 9 passed and 3 failed, raised with the BA and QA teams. A reCAPTCHA display issue on mobile was also reported.  
+• Profile and Identity: ba#44 QA testing complete, awaiting QA team closure. ba#45 blocked on an unresponsive developer, with the BRD rebuilt from scratch. ba#52 BRD updated and hosted for BA sign-off; development on hold and no QA assigned.  
+• Volunteer Onboarding: ba#31 UAT complete and verified with the BA; closing this week.  
+• Help Request Creation: ba#27 first-draft BRD complete but blocked by request#53, which has had no activity since July. ba#29 draft BRD prepared; no database resource assigned yet.  
+• Request Details Lifecycle: ba#26 has four blockers mapped, with UI merged and a PR awaiting review. ba#66 UI built but running on mock data. BRD restructuring complete for both.  
+• Dashboards: ba#17 and ba#18 confirmed as duplicates; the BA team is meeting this week to decide whether to merge them.  
+• QA Capacity: Product managers are expected to verify features themselves rather than relying solely on the QA team, which remains short-staffed.  
+• Escalation: Where a lead is unresponsive, members may tag the lead along with an executive or confidant on the main Slack channel for a faster response.  
+
+### 3. To Do:  
+• All product managers to update their BRDs against the template by next week; no extensions will be given.  
+• All product managers verify their assigned features on the test site and confirm the BRD matches what is implemented.  
+• Simran Thakuri to share the ba#33 developer details in the group for reassignment.  
+• Atharv Dabadgaonkar to restructure the ba#26 and ba#66 BRDs and confirm ownership of ba#62.  
+• All members review the updated assignment sheet and contact their BAs for status.      
+
+</details>
+
+
+<details>
 <summary>Meeting - 10/29/2026</summary>
 
 ### Date & Time:  
