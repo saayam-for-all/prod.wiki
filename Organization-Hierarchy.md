@@ -6,9 +6,11 @@
 ## Team Leads / Managers for all Groups
 
 ### Product Management
-- Priyanka Tiwari  
-- Akshay Bhagwat  
-- Likhith Kumar Vuchooru  
+- Praveen Ancha  
+- Mona Sree Muppala  
+- Anjali Choudary
+- Amrutha Hari
+- Tanmay Pathak 
 
 ### Project Management
 - Manoj Mullapudi  
