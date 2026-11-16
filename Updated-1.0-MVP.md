@@ -1,3 +1,7 @@
+<!-- COUNTDOWN_START -->
+$\textcolor{orange}{\textsf{(40 DAYS TO MVP RELEASE)}}$
+<!-- COUNTDOWN_END -->
+
 ### 1.0 MVP Tracking List (Prioritized Features)
 
 | Module / Feature Group | Page / Screen/Feature | Priority Level | BA Repo Issue ID | Product Managers | Project Managers | Business Analysts (BA) | UX Designer | Webapp Developer | QA / Tester | Microservices / Backend | Database Team | ETA |
