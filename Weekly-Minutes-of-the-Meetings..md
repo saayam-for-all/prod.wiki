@@ -6,6 +6,46 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 
 <details>
+<summary>Meeting - 11/12/2026</summary>
+
+### Date & Time:  
+•  12-Nov-2026, 2PM PST 
+
+### 1. Meeting Attendees:  
+Durga Venkata Sai Sri Kasagana (Project Manager),  
+Atharv Dabadgaonkar,  
+Harsh Sharma,  
+Harshit Beniwal,  
+Raksha Mohan,  
+Rithik Diwakar Shetty,  
+Riyush Motwani,  
+Sachin Bajpai,  
+Sai Shruthi Sridhar,  
+Siddharth Kamath,  
+Steven Saji Paul  
+
+### 2. Topics Discussed:  
+• Ownership: Product managers now own their features end to end and report updates and blockers directly in the weekly call.  
+• Profile and Identity: ba#45 BRD under BA review, developer still unreachable. ba#46 API error resolved. ba#52 BRD approved.  
+• Notifications: ba#39 awaiting QA and ba#41 awaiting a developer response; both handed over with full BRDs to the new owner.  
+• Request Details Lifecycle: ba#22 now tracked under a new Data Engineering issue, resolution expected next week. ba#25 blocked on API issues.  
+• Third-Party SSO: ba#67 manual testing complete. ba#68 still awaiting BA assignment.  
+• Volunteer Onboarding: ba#32 complete except keyboard accessibility. ba#33 has a developer assigned. ba#30 awaiting QA. ba#31 closed.  
+• Help Request Creation: ba#27 blocked by request#53. ba#29 database metadata complete, validation targeted for 18-19 November.  
+• Assignments: Several issues reassigned shortly before the call; members to work from the latest assignment sheet.  
+
+### 3. To Do:  
+• All members to post blockers and updates in the Slack group as they come in, not only during the weekly call.  
+• Riyush Motwani to confirm progress on ba#46 with the BA now the API error is resolved.  
+• Sachin Bajpai to confirm with the BA leads whether a BA has been assigned to ba#68.  
+• Harsh Sharma to return the ba#40 clarifications and provide a ba#42 update by the weekend.  
+• Executive leads to arrange task assignment for Rithik Diwakar Shetty, who is currently unassigned.  
+• All members to complete their weekly timesheets.  
+
+</details>
+
+
+<details>
 <summary>Meeting - 11/05/2026</summary>
 
 ### Date & Time:  
