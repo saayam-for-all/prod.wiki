@@ -6,6 +6,48 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 
 <details>
+<summary>Meeting - 11/19/2026</summary>
+
+### Date & Time:  
+•  19-Nov-2026, 2PM PST 
+
+### 1. Meeting Attendees:  
+Durga Venkata Sai Sri Kasagana (Project Manager),  
+Kinza Batool Naqvi (Project Manager),  
+Atharv Dabadgaonkar,  
+Bhavya Samtani,  
+Harshit Beniwal,  
+Mahek Manani,  
+Raksha Mohan,  
+Sachin Bajpai,  
+Sai Shruthi Sridhar,  
+Sanjana Soudamini Cheripelly,  
+Shreya Shinde,  
+Simran Thakuri,  
+Steven Saji Paul  
+
+### 2. Topics Discussed:  
+• New Project Manager: Kinza Batool Naqvi joined the team and introduced herself. She will support Product Management alongside the existing Project Manager.  
+• Help Request Creation: ba#27 fixes in review but the backend API owner is unidentified. ba#28 BA unresponsive for over a week. ba#29 two minor fixes in progress with the BA.  
+• Volunteer Onboarding: ba#30 has no confirmed QA and an API blocker with no point of contact. ba#33 BA unresponsive and the assigned developer is not replying. ba#80 awaiting a front-end contact.  
+• Profile and Identity: ba#47 upload error persists with the developer unresponsive since Sunday. ba#49 backend merged to the test branch and deploying, with regression testing to follow. ba#53 awaiting clarification from the new BA.  
+• Request Details Lifecycle: ba#22 awaiting a BA response and has no QA assigned. ba#24 blocker raised by the BA team. ba#25 developer has left the organization; a new QA is assigned. ba#26, #62 and #66 BRDs nearly complete.  
+• Dashboards: ba#17 awaiting an API change for search and filter. ba#18 BA unresponsive, follow-up in progress.  
+• Notifications: ba#39 development complete with testing nearly finished, closure expected next week. ba#41 backend complete but the developer has left; testing now started.  
+• Third-Party SSO: ba#67 manual testing complete with screenshots attached. ba#68 still has no BA assigned. ba#57 the contacted QA has not worked on the issue.  
+• Delivery: Around 25 issues remain for the next release; members asked to accelerate and use both Slack and WhatsApp when a contact is unresponsive.  
+
+### 3. To Do:  
+• Durga Venkata Sai Sri Kasagana to identify the backend API owner for ba#27 and the assigned developer for ba#33, and share the contacts.  
+• Shreya Shinde to be added to the combined BA and Product Manager group.  
+• Simran Thakuri to raise the ba#30 QA and API point-of-contact question with an executive.  
+• Sachin Bajpai to request the ba#68 BA assignment and ask in the MVP group who is working on ba#57.  
+• All members to contact unresponsive BAs on both Slack and WhatsApp, and post updates in the group as they come in.  
+
+</details>
+
+
+<details>
 <summary>Meeting - 11/12/2026</summary>
 
 ### Date & Time:  
