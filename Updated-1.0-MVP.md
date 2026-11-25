@@ -1,5 +1,5 @@
 <!-- COUNTDOWN_START -->
-$\textcolor{orange}{\textsf{(31 DAYS TO MVP RELEASE)}}$
+$\textcolor{orange}{\textsf{(30 DAYS TO MVP RELEASE)}}$
 <!-- COUNTDOWN_END -->
 
 ### 1.0 MVP Tracking List (Prioritized Features)
