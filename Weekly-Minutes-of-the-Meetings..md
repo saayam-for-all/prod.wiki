@@ -6,6 +6,43 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 
 <details>
+<summary>Meeting - 12/03/2026</summary>
+
+### Date & Time:  
+•  03-Dec-2026, 2PM PST 
+
+### 1. Meeting Attendees:  
+Durga Venkata Sai Sri Kasagana (Project Manager),  
+Aadil Shaikh,  
+Atharv Dabadgaonkar,  
+Harjot Singh Ball,  
+Harsh Sharma,  
+Nityam Sharma,  
+Raksha Mohan,  
+Riyush Motwani,  
+Sai Shruthi Sridhar,  
+Steven Saji Paul  
+
+### 2. Topics Discussed:  
+• Volunteer Onboarding: ba#33 blocked on a database migration, ETA pending from the senior developer. ba#80 moved to the next sprint.  
+• Profile and Identity: ba#45 no progress, developer unresponsive. ba#46 still blocked by an open bug. ba#47 API deployed on AWS, QA pending. ba#49 BA not responding.  
+• Request Details Lifecycle: ba#26 and ba#66 progressing with the BAs, UI in place. ba#62 BA unresponsive. BRD updates in the new format due next week.  
+• Request Details Lifecycle: ba#22 awaiting a BA response. ba#24 has no QA or developer assigned. ba#25 ownership being confirmed after the developer went unresponsive.  
+• Notifications: ba#40 BA inputs returned for sign-off this week, ba#42 starting. ba#39 and ba#41 knowledge transfer complete.  
+• Help Categories: New members have begun documenting future help categories, starting with sports and its subcategories.  
+• GitHub: Access and usernames still being collected; sub-issues are being created and owners assigned on the prod repository.  
+
+### 3. To Do:  
+• All members without GitHub access to complete the access form and add their username to the shared sheet.  
+• Atharv Dabadgaonkar to raise the unresponsive BA on ba#62 with the BA lead.  
+• Harsh Sharma to sign off the ba#40 BA inputs and begin ba#42.  
+• Durga Venkata Sai Sri Kasagana to follow up on the ba#45 developer and the ba#33 database migration ETA.  
+• New members to confirm where the help category documentation should be recorded.  
+
+</details>
+
+
+<details>
 <summary>Meeting - 11/19/2026</summary>
 
 ### Date & Time:  
