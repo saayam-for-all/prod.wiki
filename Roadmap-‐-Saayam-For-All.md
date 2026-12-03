@@ -5,7 +5,7 @@ Each milestone focuses on expanding features, improving user experience, and pre
 
 ---
 
-<img width="900" height="500" alt="Updated_ReleaseRoadmap" src="https://github.com/user-attachments/assets/729a2864-dc9a-450e-bc88-4743cd3c4c12" />
+<img width="900" height="500" alt="Updated_ReleaseRoadmap" src="https://github.com/user-attachments/assets/929a0e8b-9a34-4b65-8b63-b12b08065464" />
 
 
 ---
@@ -50,7 +50,7 @@ This update focuses on UI improvements, better navigation, and additional inform
 
 ---
 
-## 1.0 MVP — December 25, 2026
+## 1.0 MVP — January 15, 2027
 
 The first fully functional operational release.  
 Users can now authenticate, request help, volunteer, and manage profiles.
