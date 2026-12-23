@@ -6,6 +6,45 @@ This page is designed to document the minutes of our weekly Product Management t
 ---
 
 <details>
+<summary>Meeting - 12/17/2026</summary>
+
+### Date & Time:  
+•  17-Dec-2026, 2PM PST 
+
+### 1. Meeting Attendees:  
+Praveen Ancha,  
+Aadil Shaikh,  
+Atharv Dabadgaonkar,  
+Bhavya Samtani,  
+Harsh Sharma,  
+Mahek Manani,  
+Nityam Sharma,  
+Raksha Mohan,  
+Sai Shruthi Sridhar,  
+Shreya Shinde,  
+Steven Saji Paul  
+
+### 2. Topics Discussed:  
+• Issue 40 - still blocked while developers work on request 88, no unblock date given.  
+• Mahek reported issue 39's BA Uday has left; Sakshi is the new BA.  
+• Mahek reported issue 41 QA may be complete, but Malak is not responding to confirm.  
+• Issues 22, 24, 25 - no dev or QA updates; 22 has a dashboard display fix in progress, 25 moved to the GenAI team.  
+• Sai Shruthi reported issue 33 backend, local tests and database are done; deployment waits on Chanda's API.  
+• Shreya reported issue 27's API is done but needs frontend connection; 28 and 29 backend and database contacts are not replying.  
+• Steven reported issue 47's developer is unresponsive and QA is short staffed, so it is untested.  
+• Steven reported Dennis is not responding on issue 49, though he responds to leads.  
+
+### 3. To Do:  
+• Mahek to contact Sakshi on issue 39 and confirm issue 41 QA status.  
+• Sai Shruthi to follow up with Chanda on the issue 33 API delivery.  
+• Shreya to get issue 27 connected on frontend and escalate backend and database contacts for 28 and 29.  
+• Steven to escalate the issue 47 developer and QA gap, and route issue 49 through the leads.  
+• Durga Venkata Sai to chase dev and QA updates on issues 22, 24, 25 and an unblock date for issue 40.  
+
+</details>
+
+
+<details>
 <summary>Meeting - 12/03/2026</summary>
 
 ### Date & Time:  
